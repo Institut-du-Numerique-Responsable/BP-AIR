@@ -3,3 +3,7 @@ site/
 __pycache__/
 .DS_Store
 *.pyc
+
+# Supports d'atelier et de communication, gardés en local
+livrables/
+intégration PP/
