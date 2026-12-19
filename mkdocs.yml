@@ -16,6 +16,8 @@ theme:
   name: material
   language: fr
   custom_dir: overrides
+  logo: assets/img/inr-logo-horizontal-blanc.svg
+  favicon: assets/img/inr-favicon.svg
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
