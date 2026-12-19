@@ -3,7 +3,7 @@
 cff-version: 1.2.0
 message: "Si vous utilisez ce travail, merci de le citer comme ci-dessous."
 type: software
-title: "BP-AIR — Bonnes pratiques pour des architectures informatiques responsables"
+title: "Architecture Informatique Responsable : guide et fiches de bonnes pratiques"
 abstract: "Fiches et bonnes pratiques pour des Architectures Informatiques Responsables / Best practices for responsible IT architectures"
 authors:
   - name: "Institut du Numérique Responsable"
