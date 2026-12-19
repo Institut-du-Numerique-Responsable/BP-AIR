@@ -8,8 +8,8 @@ statut: brouillon
 proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
-version: 0.2
-maj: 2026-08-28
+version: 0.3
+maj: 2026-12-19
 fiches_liees: [M2, D1, V1]
 ---
 
@@ -23,29 +23,51 @@ Rendre compte des progrès en interne et à l'extérieur, renforcer la culture d
 
 ## Contexte et enjeux
 
-Communiquer avant d'avoir des preuves = greenwashing et perte de crédibilité. Le label est une conséquence d'une démarche réelle, pas une fin en soi. Valoriser les équipes techniques est un moteur de motivation et de rétention. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
+Communiquer avant d'avoir des preuves relève du greenwashing et coûte la crédibilité de la démarche. Le label vient consacrer une démarche réelle ; il ne la remplace pas. Valoriser les équipes techniques entretient leur motivation et donne envie de les rejoindre. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
+
+Une communication crédible dit ce qui a été mesuré, sur quel périmètre, à quelle date et avec quelle méthode. Elle dit aussi ce qui n'a pas marché. Un lecteur qui trouve une limite avouée croit le reste.
 
 ## Étapes de mise en œuvre
 
-1. S'appuyer sur le **tableau de bord KPI** ([M2](M2-pilotage-kpi.md)), mis à jour régulièrement.
-2. Traduire les résultats techniques en **bénéfices compréhensibles** (« −50 % de requêtes CPU sur l'app X »).
-3. Publier **retours d'expérience** et **études de cas** ; alimenter le rapport RSE.
-4. Envisager la **labellisation** lorsque la démarche est suffisamment structurée :
+1. **Partir des preuves.** S'appuyer sur le **tableau de bord** ([M2](M2-pilotage-kpi.md)). Relier chaque affirmation à un indicateur, à son périmètre, à sa date et à sa méthode.
+
+2. **Définir les publics.** Distinguer la direction, les équipes, les clients, les candidats et les autorités. Chacun attend une réponse différente : coût et risque, reconnaissance, preuve, sens du travail, conformité.
+
+3. **Traduire les résultats.** Transformer une mesure technique en bénéfice compréhensible, avec le point de départ et le point d'arrivée : « le temps de calcul de l'application X a baissé de moitié en un an ».
+
+4. **Dire les limites.** Publier les objectifs manqués, les données estimées et le périmètre non couvert.
+
+5. **Valoriser les équipes.** Nommer les personnes et les équipes à l'origine des résultats, en interne d'abord. Leur donner la parole dans les retours d'expérience.
+
+6. **Publier.** Rédiger des **retours d'expérience** et des **études de cas**, et alimenter le rapport RSE ou de durabilité ([D1](D1-conformite.md)).
+
+7. **Faire relire avant de diffuser.** Passer chaque communication externe au crible du **Guide anti-greenwashing de l'ADEME**. Écarter les affirmations globales, comme « vert » ou « neutre », qu'aucune mesure ne soutient.
+
+8. **Envisager la labellisation** lorsque la démarche est suffisamment structurée :
    le **Label Numérique Responsable** de l'INR et de France IT, opéré par l'Agence LUCIE,
    propose deux niveaux. Le référentiel international de l'**ICDSC** peut aussi servir
    de cadre commun aux organismes qui évaluent et labellisent les organisations.
-5. S'appuyer sur le **Guide anti-greenwashing de l'ADEME** pour toute communication externe.
+
+## Livrables attendus
+
+- un plan de communication par public ;
+- un dossier de preuves : indicateurs, périmètres, dates, méthodes ;
+- des retours d'expérience et des études de cas publiés ;
+- la contribution au rapport RSE ou de durabilité ;
+- le dossier de candidature au label, le moment venu.
 
 ## Indicateurs et objectifs
 
-- **KPI** : fréquence de mise à jour du tableau de bord ; nombre de communications internes / trimestre.
-- ***OKR*** : +20 % de perception positive du NR (enquête collaborateurs) ; Label NR niveau 1 sous 18 mois ; 4 publications/an.
+- **KPI** : fréquence de mise à jour du tableau de bord ; nombre de communications internes par trimestre ; part des affirmations publiées reliées à un indicateur ; perception de la démarche dans l'enquête auprès des collaborateurs.
+- ***OKR*** : 4 publications par an ; perception de la démarche en hausse par rapport à la première enquête ; Label NR niveau 1 sous 18 mois.
 
 ## Pièges à éviter
 
-- Communiquer avant d'avoir des preuves → greenwashing et perte de crédibilité.
-- Viser le label comme une fin en soi plutôt que comme la conséquence d'une démarche réelle.
-- Oublier de valoriser les équipes techniques (moteur de motivation et de rétention).
+- Communiquer avant d'avoir des preuves. Vous perdez votre crédit.
+- Viser le label pour lui-même, sans démarche réelle derrière.
+- Oublier de valoriser les équipes techniques.
+- Taire les échecs et les limites.
+- Publier un chiffre sans son périmètre ni sa date.
 
 ## Outils et ressources
 
@@ -65,3 +87,8 @@ Communiquer avant d'avoir des preuves = greenwashing et perte de crédibilité. 
 - [M2 — Pilotage et tableau de bord KPI](M2-pilotage-kpi.md)
 - [D1 — Mettre en œuvre et contrôler la conformité](D1-conformite.md)
 - [V1 — Évaluer la maturité des parties prenantes](V1-maturite-parties-prenantes.md)
+
+<!-- Notes de coédition (interne au GT, non publiées sur le site) :
+     Fiche étoffée le 2026-12-19 : étapes détaillées, livrables, objections,
+     objectifs rapportés à une valeur de départ. Ajouts à relire et à valider
+     par le GT. -->
