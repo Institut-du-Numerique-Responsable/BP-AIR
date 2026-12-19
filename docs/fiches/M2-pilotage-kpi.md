@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-06-04
+maj: 2026-12-19
 fiches_liees: [M1, D2]
 ---
 
@@ -23,7 +23,7 @@ Mettre en place un pilotage continu de la démarche NR : indicateurs multidimens
 
 ## Contexte et enjeux
 
-« On ne pilote que ce que l'on mesure. » Le diagnostic ([M1](M1-diagnostic.md)) donne le point de départ ; le pilotage transforme cette photo en film. Un bon KPI NR croise les **5 axes du NR**, le **cycle de vie**, les **couches d'architecture** et le triptyque **People / Planet / Prosperity**. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
+« On ne pilote que ce que l'on mesure. » Le diagnostic ([M1](M1-diagnostic.md)) donne le point de départ ; le pilotage transforme cette photo en film. Un bon KPI NR croise les **5 axes du NR**, le **cycle de vie**, les **couches d'architecture** et le triptyque **People / Planet / Profit**. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
 
 ## Étapes de mise en œuvre
 

@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: []
 reviewers: []
 version: 0.1
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [V1, I2, I3, D1]
 ---
 
@@ -138,7 +138,7 @@ aussi en flux supprimés ([C4](C4-dette-integration.md)).
 | Catégorie | Outil / Ressource | Usage | Lien |
 |---|---|---|---|
 | Cadre | **Data Act** | Obligations de changement de fournisseur applicables depuis le 12 septembre 2025 | <https://digital-strategy.ec.europa.eu/en/policies/data-act> |
-| Cadre | **DORA** | Stratégies de sortie et risque sur les tiers, secteur financier | <https://www.digital-operational-resilience-act.com/> |
+| Cadre | **DORA** | Stratégies de sortie et risque sur les tiers, secteur financier | <https://eur-lex.europa.eu/eli/reg/2022/2554/oj?locale=fr> |
 | Qualification | **SecNumCloud** (ANSSI) | Qualification française des offres cloud de confiance | <https://cyber.gouv.fr/secnumcloud> |
 | Écosystème | **Gaia-X** | Cadre européen d'interopérabilité et de portabilité | <https://gaia-x.eu/> |
 | Achats | 🟢 **Clausier NR** (INR) | Clauses types pour CCTP et CCAP, réversibilité comprise | <https://institutnr.org/clausier-numerique-ecoresponsable> |

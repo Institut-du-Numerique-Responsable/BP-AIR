@@ -18,7 +18,8 @@ d'architecture, sans que personne ne les nomme ainsi.
 
 ### Les chiffres et leur périmètre
 
-L'ADEME et l'Arcep ont réévalué l'empreinte du numérique en France en novembre 2024.
+L'ADEME a mis à jour en janvier 2025 l'évaluation de l'empreinte du numérique en
+France menée avec l'Arcep.
 Elle atteint **4,4 % de l'empreinte carbone nationale** (29,5 MtCO₂e pour 2022),
 contre 2,5 % estimé en 2020, et **11 % de la consommation électrique** du pays
 (51,5 TWh, jusqu'à 65 TWh en comptant les datacenters installés à l'étranger qui
@@ -307,7 +308,7 @@ d'hier ([C3](fiches/C3-ia-sobre.md)).
 
 ---
 
-## 4. Synthèse : la matrice architecte
+## 3. Synthèse : la matrice architecte
 
 Croise chaque fiche avec les couches d'architecture qu'elle mobilise. Une fiche qui
 n'active qu'une colonne se traite dans une équipe ; une fiche qui en active cinq
@@ -338,7 +339,7 @@ demande un arbitrage transverse.
 
 ### Par où commencer
 
-Les dix-sept fiches ne se traitent pas de front. Trois séquences possibles selon
+Les dix-huit fiches ne se traitent pas de front. Trois séquences possibles selon
 votre point de départ.
 
 **Sans mandat.** G1, puis G3 et G2. Obtenir l'arbitrage avant d'engager la mesure,
@@ -357,7 +358,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 
 ---
 
-## 5. Boîte à outils et ressources
+## 4. Boîte à outils et ressources
 
 !!! tip "Le catalogue de référence"
     L'INR maintient une **[Boîte à outils du Numérique Responsable](https://sustainableit-tools.isit-europe.org/)**
@@ -393,7 +394,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 | 🟢 **GR491 (INR)** | Référentiel d'éco-conception | <https://gr491.isit-europe.org/> |
 | **RGESN (ARCEP/ARCOM)** | Référentiel général d'éco-conception | <https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/> |
 | 🟢 **Green Claude** (INR) | Skill d'éco-conception pour Claude Code : audit RGESN/GR491/GSF et sobriété IA dans l'IDE | [Présentation](https://institut-du-numerique-responsable.github.io/green-claude/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-claude) |
-| 🟢 **Skill NR** (INR) | Règles d'éco-conception (RGESN, GR491, Opquast, RGAA) pour 11 assistants IA de code, en 13 langues | [Présentation](https://institut-du-numerique-responsable.github.io/skill-nr/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/skill-nr) |
+| 🟢 **Green Skill** (INR) | Règles d'éco-conception (RGESN, GR491, Opquast, RGAA) pour 11 assistants IA de code, en 13 langues | [Présentation](https://institut-du-numerique-responsable.github.io/green-skill/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-skill) |
 
 ### Achats et gouvernance
 | Ressource | Usage | Lien |
@@ -420,7 +421,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 
 ---
 
-## 6. Glossaire
+## 5. Glossaire
 
 <figure markdown>
   ![Les trois scopes d'émissions de GES (GHG Protocol / ISO 14064)](assets/img/arbre-ges-scopes.svg)

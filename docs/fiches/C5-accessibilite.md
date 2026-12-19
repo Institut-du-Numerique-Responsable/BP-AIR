@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: []
 reviewers: []
 version: 0.1
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [C1, D1, M1, I2]
 ---
 
@@ -59,8 +59,9 @@ au poids des interfaces qu'ils remplacent, et ils ne justifient aucun arbitrage
 contre l'accessibilité.
 
 **L'obligation s'est étendue au privé.** Le European Accessibility Act s'applique
-depuis le 28 juin 2025 aux entreprises de plus de 10 salariés et 2 M€ de chiffre
-d'affaires fournissant un service B2C couvert. Le RGAA reste opposable au secteur
+depuis le 28 juin 2025 aux entreprises fournissant un service B2C couvert, dès qu'elles emploient
+10 salariés ou plus, ou dépassent 2 M€ de chiffre d'affaires ou de total de bilan.
+Seules les microentreprises, sous ces deux seuils à la fois, sont exemptées. Le RGAA reste opposable au secteur
 public. Les échéances figurent en [D1](D1-conformite.md).
 
 Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
@@ -153,7 +154,7 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
 | Qualité web | **Opquast** | Bonnes pratiques croisant accessibilité, sobriété et qualité | <https://www.opquast.com/> |
 | Documentation | 🟢 **MDN Accessibilité** | Référence technique pour les équipes | <https://developer.mozilla.org/fr/docs/Web/Accessibility> |
 | Référentiel | 🟢 **GR491** (INR) | Critères croisant accessibilité et éco-conception | <https://gr491.isit-europe.org/> |
-| Code | 🟢 **Skill NR** (INR) | Règles RGAA et RGESN pour les assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/skill-nr/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/skill-nr) |
+| Code | 🟢 **Green Skill** (INR) | Règles RGAA et RGESN pour les assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/green-skill/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-skill) |
 
 ## Fiches liées
 

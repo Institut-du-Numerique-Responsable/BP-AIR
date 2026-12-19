@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.2
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [G1, G2, G4, M1]
 ---
 
@@ -139,7 +139,7 @@ Le commanditaire valide les objectifs retenus. Pour chaque sujet différé, éca
 |---|---|---|
 | 🟢 **GPC-ONR** (INR) | Évaluer et prioriser collectivement les 32 cibles des Objectifs du Numérique Responsable | <https://institut-du-numerique-responsable.github.io/GPC-ONR/> |
 | **Objectifs de développement durable** (ONU) | Consulter les objectifs et leurs cibles | <https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/> |
-| **Guide de référence de conception responsable des services numériques** (MiNumEco) | Identifier des critères applicables aux services numériques | <https://ecoresponsable.numerique.gouv.fr/publications/gr491/> |
+| 🟢 **GR491** (INR), guide de référence de conception responsable de services numériques | Identifier des critères applicables aux services numériques | <https://gr491.isit-europe.org/> |
 
 ## Fiches liées
 
