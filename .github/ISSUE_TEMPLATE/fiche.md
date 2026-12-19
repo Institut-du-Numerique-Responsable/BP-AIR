@@ -12,6 +12,6 @@ labels: fiche
 <!-- Décrivez le sujet, le manque, ou le point à trancher -->
 
 ## Thème
-<!-- Gouvernance & Stratégie | Mesure & Diagnostic | Conception sobre | Infrastructure & Matériel | Chaîne de valeur | Déploiement & Valorisation -->
+<!-- Gouvernance et stratégie | Mesure et diagnostic | Conception sobre | Infrastructure et matériel | Chaîne de valeur | Déploiement et valorisation -->
 
 ## Sources / références éventuelles

@@ -1,303 +1,154 @@
 # BP-AIR : fiches de bonnes pratiques pour des architectures informatiques responsables
 
-[![Site en ligne](https://img.shields.io/badge/site-en%20ligne-2b3a4a)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
-[![Release](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/BP-AIR?label=version)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/releases)
-[![Licence CC BY-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--SA%204.0-lightgrey)](LICENSE)
-[![Déploiement](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml/badge.svg)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml)
+[![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
+[![Version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/BP-AIR?style=flat&label=version&color=2b3a4a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/releases)
+[![Contenu : un guide et 18 fiches](https://img.shields.io/badge/contenu-guide%20%2B%2018%20fiches-2b3a4a?style=flat)](https://institut-du-numerique-responsable.github.io/BP-AIR/#les-fiches-par-theme)
+[![Licence : CC BY-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--SA%204.0-5f6b7a?style=flat&logo=creativecommons&logoColor=white)](LICENSE)
 
-Espace de travail collaboratif du **Groupe de Travail AIR** (Institut du Numérique Responsable — INR / ISIT) pour **co-écrire** les fiches de bonnes pratiques et les **publier automatiquement** sous forme de site web.
+[![État du déploiement](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/BP-AIR/deploy.yml?branch=main&style=flat&label=d%C3%A9ploiement)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml)
+[![État des liens externes](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/BP-AIR/liens.yml?style=flat&label=liens%20externes)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/liens.yml)
+[![Dernière mise à jour](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/BP-AIR/main?style=flat&label=derni%C3%A8re%20mise%20%C3%A0%20jour&color=5f6b7a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/commits/main)
+[![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-007c98?style=flat)](CONTRIBUTING.md)
 
-🌐 **Site en ligne** : <https://institut-du-numerique-responsable.github.io/BP-AIR/>
+[![Architecture informatique responsable : guide et 18 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
 
----
+Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 18 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
 
-## 1. Le principe en une phrase
+**Lire le guide :** <https://institut-du-numerique-responsable.github.io/BP-AIR/>
 
-Vous écrivez du **Markdown** (texte simple) dans ce dépôt → un robot le transforme en **site web** et le publie tout seul. **Aucune mise en forme manuelle**, aucun outil à installer pour contribuer.
+## Sommaire
 
----
+- [Le contenu](#le-contenu)
+- [Contribuer](#contribuer)
+- [Fonctionnement de la publication](#fonctionnement-de-la-publication)
+- [Structure du dépôt](#structure-du-dépôt)
+- [Référencement](#référencement)
+- [Citer ce travail](#citer-ce-travail)
+- [Licence](#licence)
 
-## 2. Comment ça marche (architecture)
+## Le contenu
 
-```
-                 ┌─────────────────────────────────────────--─┐
-   Vous éditez   │  Dépôt GitHub (les fichiers .md)           │
-   une fiche  ──►│  docs/fiches/*.md  +  docs/guide-unifie.md │
-                 └───────────────────┬─────────────────────--─┘
-                                     │  push / merge sur "main"
-                                     ▼
-                 ┌──────────────────────────────--────────────┐
-   Automatique   │  GitHub Actions (.github/workflows)        │
-   (~30 s)       │  1. installe MkDocs Material               │
-                 │  2. construit le site (HTML)               │
-                 │  3. le déploie sur GitHub Pages            │
-                 └───────────────────┬─────────────────--─────┘
-                                     ▼
-                 ┌───────────────────────────────────────-───┐
-   Résultat      │  Site public, à jour                      │
-                 │  institut-du-numerique-responsable        │
-                 │       .github.io/BP-AIR/                  │
-                 └────────────────────────────────────────-──┘
-```
+Le [guide](https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/) pose les fondations : six piliers, l'équation de Kaya appliquée au SI, une matrice de synthèse, une boîte à outils et un glossaire. Les fiches décrivent ensuite les chantiers, un par un.
 
-**Briques techniques :**
-
-| Élément | Rôle |
+| Thème | Fiches |
 |---|---|
-| **Markdown** (`.md`) | Le contenu, écrit par le GT. Source unique de vérité. |
-| **MkDocs** + thème **Material** | Moteur qui transforme le Markdown en site (menu, recherche, thème clair/sombre). |
-| **`mkdocs.yml`** | Configuration : titre, navigation par thème, options. |
-| **GitHub Actions** (`.github/workflows/deploy.yml`) | Construit et déploie le site à chaque modification de `main`. |
-| **GitHub Pages** | Héberge le site public gratuitement. |
+| **Gouvernance et stratégie** | [G1 Mandat](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G1-mandat/) · [G2 Parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G2-parties-prenantes/) · [G3 Objectifs et ODD](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G3-objectifs-odd/) · [G4 Feuille de route](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G4-feuille-de-route/) |
+| **Mesure et diagnostic** | [M1 Diagnostic](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M1-diagnostic/) · [M2 Pilotage et KPI](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M2-pilotage-kpi/) |
+| **Conception sobre** | [C1 Éco-conception des services](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C1-eco-conception-services/) · [C2 Cycle de vie des données](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C2-cycle-vie-donnees/) · [C3 IA sobre](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C3-ia-sobre/) · [C4 Dette d'intégration](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C4-dette-integration/) · [C5 Accessibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C5-accessibilite/) |
+| **Infrastructure et matériel** | [I1 Infrastructures et environnements](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I1-infrastructures/) · [I2 Achats responsables](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I2-achats-responsables/) · [I3 Résilience et sobriété](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I3-resilience/) |
+| **Chaîne de valeur** | [V1 Maturité des parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V1-maturite-parties-prenantes/) · [V2 Souveraineté et réversibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V2-souverainete/) |
+| **Déploiement et valorisation** | [D1 Conformité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D1-conformite/) · [D2 Communiquer et valoriser](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D2-communiquer-valoriser/) |
 
-> Personne n'a besoin de comprendre cette mécanique pour contribuer. Elle tourne seule.
+Les 18 fiches portent aujourd'hui le statut `brouillon` : le GT les publie en transparence avant leur validation, et le site l'indique par un bandeau en tête de page.
 
----
+## Contribuer
 
-## 3. Structure du dépôt
+Vous écrivez du Markdown dans votre navigateur, sans rien installer :
+
+1. Ouvrez une fiche dans [`docs/fiches/`](docs/fiches/) et cliquez sur le crayon (« Edit this file »).
+2. Modifiez le texte en gardant les sections du modèle.
+3. Cliquez sur « Commit changes », puis choisissez « Create a new branch and start a pull request ».
+4. Un autre membre du GT relit et approuve votre proposition.
+5. Après la fusion, le site se met à jour seul.
+
+Le guide [CONTRIBUTING.md](CONTRIBUTING.md) détaille la suite : créer une fiche, remplir son entête, ajouter un schéma, travailler en local avec Git, ou contribuer sans Git.
+
+Pour signaler une erreur sans la corriger vous-même, [ouvrez un ticket](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/issues/new/choose).
+
+## Fonctionnement de la publication
+
+```mermaid
+flowchart LR
+    A["Vous modifiez une fiche<br>(Markdown)"] --> B["Pull request<br>relue par un membre"]
+    B --> C["Fusion dans main"]
+    C --> D["GitHub Actions<br>construit le site"]
+    D --> E["GitHub Pages<br>publie le site"]
+```
+
+| Brique | Rôle |
+|---|---|
+| **Markdown** (`docs/`) | Le contenu écrit par le GT, seule source du site. |
+| **MkDocs** et le thème **Material** | Transforment le Markdown en site : menu, recherche, thème clair ou sombre. |
+| **`mkdocs.yml`** | Règle le titre, la navigation par thème et les options. |
+| **GitHub Actions** (`deploy.yml`) | Construit le site à chaque pull request, puis le déploie à chaque fusion dans `main`. |
+| **GitHub Pages** | Héberge le site public. |
+
+La branche `main` est protégée : toute modification passe par une pull request, et un autre membre doit l'approuver avant la fusion. La vérification `build` lance `mkdocs build --strict` sur chaque pull request et signale les liens internes cassés.
+
+Un second automate, `liens.yml`, teste les liens externes le 1<sup>er</sup> de chaque mois et ouvre un ticket s'il en trouve un mort.
+
+## Structure du dépôt
 
 ```
 BP-AIR/
-├── docs/                       # tout le contenu du site
-│   ├── index.md                # page d'accueil
-│   ├── guide-unifie.md         # fondations théoriques (6 piliers, matrice, outils, glossaire)
-│   ├── contributeurs.md        # autrices, auteurs et intervenants du GT
-│   ├── robots.txt              # indexation, moteurs et robots IA
+├── docs/                         # tout le contenu du site
+│   ├── index.md                  # page d'accueil
+│   ├── guide-unifie.md           # le guide : fondations, matrice, outils, glossaire
+│   ├── contributeurs.md          # autrices, auteurs et intervenants du GT
+│   ├── fiches/                   # une fiche par fichier, de G1 à D2
 │   ├── assets/
-│   │   ├── img/                # illustrations et schémas (WebP + SVG)
-│   │   └── extra.css           # styles (figures, zoom, bandeaux de statut)
-│   └── fiches/                 # une fiche = un fichier .md
-│       ├── G1-mandat.md
-│       ├── ...
-│       └── D2-communiquer-valoriser.md
-├── overrides/                  # surcharges du thème
-│   ├── main.html               # bandeau de statut + balises SEO / JSON-LD
-│   └── partials/copyright.html # pied de page et logos
-├── hooks/llms.py               # génère llms.txt et llms-full.txt au build
-├── TEMPLATE-fiche.md           # modèle à copier pour créer une fiche
-├── mkdocs.yml                  # configuration + navigation
-├── requirements.txt            # dépendances épinglées
-├── CONTRIBUTING.md             # guide détaillé de contribution
-├── SECURITY.md                 # signalement de vulnérabilité
-├── CITATION.cff                # métadonnées de citation
-├── LICENSE                     # CC BY-SA 4.0
-├── README.md                   # ce fichier
+│   │   ├── img/                  # schémas (SVG), images (WebP), logos, image de partage
+│   │   └── extra.css             # styles du site
+│   ├── robots.txt                # consignes aux robots d'indexation
+│   ├── eb88…d2.txt               # clé IndexNow (ne pas supprimer)
+│   └── google0e77…04a.html       # validation Google Search Console (ne pas supprimer)
+├── overrides/                    # surcharges du thème
+│   ├── main.html                 # bandeau de statut, balises de partage, JSON-LD
+│   └── partials/copyright.html   # pied de page et logos
+├── hooks/llms.py                 # génère llms.txt et llms-full.txt à la construction
+├── outils/image-partage/         # source HTML de l'image de partage
+├── TEMPLATE-fiche.md             # modèle à copier pour créer une fiche
+├── mkdocs.yml                    # configuration et navigation
+├── requirements.txt              # dépendances Python, versions figées
+├── CONTRIBUTING.md               # guide de contribution
+├── SECURITY.md                   # signalement d'une vulnérabilité
+├── CITATION.cff                  # métadonnées de citation
+├── LICENSE                       # CC BY-SA 4.0
 └── .github/
-    ├── workflows/deploy.yml    # build + déploiement automatiques
-    ├── workflows/liens.yml     # vérification mensuelle des liens externes
-    ├── CODEOWNERS              # relecteurs par défaut
+    ├── workflows/deploy.yml      # construction et déploiement
+    ├── workflows/liens.yml       # contrôle mensuel des liens externes
+    ├── CODEOWNERS                # relecteurs par défaut
     ├── PULL_REQUEST_TEMPLATE.md
     └── ISSUE_TEMPLATE/fiche.md
 ```
 
-### Les 18 fiches, par thème
+## Référencement
 
-| Code | Thème | Fiches |
+Le contenu est sous licence CC BY-SA, qui impose de citer l'INR. Le site aide donc les moteurs de recherche et les assistants IA à le trouver et à l'attribuer.
+
+| Dispositif | Emplacement | Rôle |
 |---|---|---|
-| G1–G4 | **Gouvernance et stratégie** | Mandat · Parties prenantes · Objectifs et ODD · Feuille de route |
-| M1–M2 | **Mesure et diagnostic** | Diagnostic · Pilotage et KPI |
-| C1–C5 | **Conception sobre** | Éco-conception des services · Cycle de vie des données · IA sobre · Dette d'intégration · Accessibilité |
-| I1–I3 | **Infrastructure et matériel** | Infrastructures et environnements · Achats responsables · Résilience et sobriété |
-| V1–V2 | **Chaîne de valeur** | Maturité des parties prenantes · Souveraineté et réversibilité |
-| D1–D2 | **Déploiement et valorisation** | Conformité · Communiquer et valoriser |
+| Description de chaque page | `description:` dans l'entête | Donne à chaque page son propre résumé dans les résultats de recherche. |
+| Open Graph et Twitter Card | `overrides/main.html` | Affichent un aperçu au partage d'un lien. L'image est `docs/assets/img/og-bp-air.png`. |
+| JSON-LD schema.org | `overrides/main.html` | Déclare l'INR comme éditeur, et chaque fiche comme `TechArticle` avec sa licence et sa date. |
+| `llms.txt` et `llms-full.txt` | générés par `hooks/llms.py` | Fournissent aux assistants IA un index et le texte complet, au format [llmstxt.org](https://llmstxt.org). |
+| `sitemap.xml` | généré par MkDocs | Liste les 21 pages du site. Il est déclaré dans Google Search Console. |
+| IndexNow | clé dans `docs/` | Signale les pages modifiées à Bing et aux moteurs partenaires. |
+| `CITATION.cff` | racine du dépôt | Fournit la citation que GitHub affiche dans « Cite this repository ». |
+
+En créant une fiche, vous n'avez qu'un champ à remplir pour le référencement : `description:`, une phrase de 150 à 160 caractères. MkDocs génère le reste à chaque construction.
+
+Le fichier `docs/robots.txt` est publié sous `/BP-AIR/robots.txt`. Les robots ne lisent ce fichier qu'à la racine d'un domaine : sur GitHub Pages, il sert de déclaration d'intention et n'a pas d'effet technique.
+
+## Citer ce travail
+
+GitHub propose la citation dans le menu « Cite this repository », à partir de [`CITATION.cff`](CITATION.cff). En texte :
+
+> Institut du Numérique Responsable, Groupe de Travail AIR. *BP-AIR : bonnes pratiques pour des architectures informatiques responsables*, version 1.1.0, 2026. <https://institut-du-numerique-responsable.github.io/BP-AIR/>
+
+La page [Contributeurs](https://institut-du-numerique-responsable.github.io/BP-AIR/contributeurs/) nomme les personnes qui ont écrit et relu ces contenus.
+
+## Licence
+
+Le contenu du dépôt (guide, fiches, schémas) est publié sous licence [Creative Commons Attribution, Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+
+Vous pouvez le partager et l'adapter, y compris pour un usage commercial, à deux conditions :
+
+- **Attribution** : créditez « Institut du Numérique Responsable / ISIT, Groupe de Travail AIR » et indiquez vos modifications.
+- **Partage dans les mêmes conditions** : diffusez toute œuvre dérivée sous la même licence.
+
+Le contenu dérive de publications INR/ISIT déjà sous CC BY-SA 4.0, et cette licence s'étend aux travaux dérivés. En contribuant, vous acceptez de diffuser votre contribution sous cette licence.
 
 ---
 
-## 4. Utiliser le site (lecture)
-
-Rien à installer. Ouvrez <https://institut-du-numerique-responsable.github.io/BP-AIR/> :
-
-- **Menu de gauche** : les fiches rangées par thème.
-- **Barre de recherche** (en haut) : recherche plein texte dans tout le contenu.
-- **Bouton clair/sombre** (en haut).
-- Le site est **responsive** (lisible sur mobile).
-
----
-
-## 5. Éditer une fiche (le plus simple — dans le navigateur)
-
-Pas besoin de Git en ligne de commande.
-
-1. Sur le site ou GitHub, ouvrez le fichier de la fiche dans `docs/fiches/`.
-2. Cliquez sur l'icône **crayon ✏️** (« Edit this file »). *(Astuce : depuis la page d'accueil du dépôt, la touche `.` ouvre un éditeur web complet, `github.dev`.)*
-3. Modifiez le texte en respectant les **sections du modèle** (Objectif, Contexte, Étapes, KPIs, Pièges…).
-4. En bas : **Commit changes** → choisissez **« Create a new branch and start a pull request »**.
-5. Un autre membre **relit et approuve** la Pull Request, puis la **merge**.
-6. ~30 s plus tard, le **site est à jour automatiquement**.
-
-### Créer une nouvelle fiche
-
-1. Copiez `TEMPLATE-fiche.md` dans `docs/fiches/` en la nommant `CODE-titre-court.md` (ex. `G5-formation.md`).
-2. Remplissez l'entête `---` (frontmatter) : `id`, `titre`, `theme`, `proprietaire`, `contributeurs`…
-3. Ajoutez-la dans `mkdocs.yml` (sous le bon thème) **et** dans le tableau de `docs/index.md`.
-4. Ouvrez une Pull Request.
-
-### L'entête de chaque fiche (frontmatter)
-
-```yaml
----
-id: C1
-titre: Éco-concevoir les services numériques
-theme: Conception sobre
-statut: brouillon        # brouillon → en-revue → validé
-proprietaire: INR/ISIT   # entité détentrice de la fiche
-contributeurs: [Prénom Nom]   # rédacteurs ; ajoutez-vous quand vous contribuez
-reviewers: []
-version: 0.1
-maj: 2026-06-04
----
-```
-
-- Ajoutez votre nom dans `contributeurs` quand vous travaillez sur une fiche (évite les éditions concurrentes : voyez qui est déjà dessus).
-- Passez `statut` à `en-revue` quand la fiche est prête, `validé` quand le GT l'a actée.
-- Avant `validé`, **supprimez la section « Notes de coédition »** en bas de fiche.
-
-### Ajouter une image / un schéma
-
-1. Déposez le fichier dans `docs/assets/img/` (nom explicite, ex. `cartographie-urbanisation.webp`). **Format WebP** pour les images matricielles, SVG pour les schémas vectoriels : `cwebp -q 82 schema.png -o schema.webp`.
-2. Insérez-le dans une fiche/section avec une légende — le **zoom plein écran** au clic est automatique :
-
-   ```markdown
-   <figure markdown>
-     ![Texte alternatif décrivant l'image](../assets/img/mon-schema.webp)
-     <figcaption>Légende affichée sous l'image.</figcaption>
-   </figure>
-   ```
-
-   Chemin : `assets/img/...` depuis `index.md` / `guide-unifie.md`, **`../assets/img/...`** depuis une fiche dans `docs/fiches/`.
-3. Renseignez toujours le **texte alternatif** (accessibilité) et **créditez la source** si l'image n'est pas la vôtre.
-
-> ⚖️ Les schémas issus des publications INR/ISIT sont sous licence **CC BY-SA 4.0**, comme l'ensemble de ce dépôt (voir §10) : attribution + même licence obligatoires.
-
-> Détail complet du workflow et des règles d'écriture : **[CONTRIBUTING.md](CONTRIBUTING.md)**.
-
----
-
-## 6. Travailler à plusieurs (branche protégée + Pull Requests)
-
-La branche `main` est **protégée** : personne ne pousse directement dessus. Toute évolution passe par une **Pull Request (PR) relue**. C'est ce qui rend la coédition sûre — rien n'arrive en ligne sans relecture, et l'historique reste propre.
-
-### Règles en vigueur sur `main`
-- ❌ Pas de push direct sur `main`.
-- ✅ Toute modification via une **branche** + une **Pull Request**.
-- 👁️ **1 approbation** d'un autre membre minimum avant de pouvoir fusionner.
-- 🤖 La **construction du site doit réussir** (vérification automatique `build`, qui lance `mkdocs build --strict` : liens cassés, navigation invalide = PR bloquée).
-- 🔄 La PR doit être **à jour** avec `main` avant fusion.
-
-### Le parcours d'une évolution ou d'une correction
-
-```
-1. Créer une branche       (depuis main)
-        │
-2. Modifier la / les fiche(s) en Markdown
-        │
-3. Ouvrir une Pull Request  → décrire le changement
-        │
-4. Vérification auto "build" (mkdocs --strict)   ──┐
-        │                                          │ doivent être OK
-5. Relecture + approbation d'un membre  ───────────┘
-        │
-6. Fusion (Merge) dans main
-        │
-7. Déploiement automatique → site à jour (~30 s)
-```
-
-### A. Tout dans le navigateur (recommandé pour la plupart)
-1. Ouvrez la fiche dans `docs/fiches/`, cliquez **✏️ Edit**.
-2. Faites vos modifications.
-3. **Commit changes** → cochez **« Create a new branch and start a pull request »** → nommez la branche (ex. `correction-C1-typo`) → **Propose changes**.
-4. Renseignez le titre/description, **Create pull request**.
-5. Attendez le ✅ de la vérification `build`, demandez la relecture (`Reviewers`).
-6. Après approbation, cliquez **Merge pull request**. Le site se met à jour seul.
-
-### B. En local avec Git (pour les contributions plus larges)
-```bash
-git clone https://github.com/Institut-du-Numerique-Responsable/BP-AIR.git
-cd BP-AIR
-git switch -c ma-contribution          # nouvelle branche
-# … éditer les fichiers, prévisualiser avec « mkdocs serve » (voir §7) …
-git add -A && git commit -m "Décrit le changement"
-git push -u origin ma-contribution
-gh pr create --fill                    # ou ouvrir la PR depuis l'interface GitHub
-```
-
-### Bonnes pratiques
-- **Une PR = un sujet** (une fiche ou une correction ciblée) → relecture plus simple, fusion plus rapide.
-- Ajoutez-vous dans `contributeurs` (frontmatter) de la fiche travaillée.
-- Nom de branche parlant : `ajout-G5-formation`, `maj-outils-I1`, `correction-liens-C2`.
-- Répondez aux commentaires de relecture en poussant de nouveaux commits sur la **même branche** (la PR se met à jour automatiquement).
-
----
-
-## 7. Prévisualiser en local (optionnel, pour les plus à l'aise)
-
-Pour voir le rendu avant de pousser :
-
-```bash
-git clone https://github.com/Institut-du-Numerique-Responsable/BP-AIR.git
-cd BP-AIR
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-mkdocs serve            # ouvre http://127.0.0.1:8000 (recharge auto)
-```
-
----
-
-## 8. Contribuer sans Git (alternative)
-
-Pour les membres bloqués par Git ou par les règles de sécurité de leur entreprise : rédigez le brouillon dans **HackMD** (<https://hackmd.io>, Markdown en temps réel, commentaires), puis un membre à l'aise avec Git reporte le contenu validé dans le dépôt via une Pull Request.
-
----
-
-## 9. Publication — résumé
-
-| Question | Réponse |
-|---|---|
-| Qui publie ? | Personne manuellement — GitHub Actions le fait à chaque merge sur `main`. |
-| Combien de temps ? | ~30 secondes après le merge. |
-| Où voir l'état ? | Onglet **Actions** du dépôt. |
-| Coût ? | Gratuit (dépôt public + GitHub Pages). |
-
----
-
-## 10. Référencement (moteurs et assistants IA)
-
-Le site est outillé pour être trouvé *et* correctement cité, y compris par les
-assistants IA, un enjeu direct pour un travail sous CC BY-SA, dont l'attribution
-est une obligation de licence.
-
-| Dispositif | Où | Rôle |
-|---|---|---|
-| Description propre à chaque page | `description:` dans le frontmatter | Évite la description générique dupliquée sur les 16 pages, principal frein au classement. |
-| Open Graph + Twitter Card | `overrides/main.html` | Aperçu correct au partage (LinkedIn, Slack, X). Visuel : `docs/assets/img/og-bp-air.png`. |
-| JSON-LD schema.org | `overrides/main.html` | Déclare l'Organisation éditrice, le site et chaque fiche en `TechArticle`, avec licence, auteur et date. C'est ce que lisent Google et les assistants pour attribuer. |
-| `llms.txt` + `llms-full.txt` | générés par `hooks/llms.py` | Index et corpus complet au format [llmstxt.org](https://llmstxt.org), pour que les assistants citent le guide sans parcourir le site. |
-| `robots.txt` | `docs/robots.txt` | Autorise explicitement les robots IA nommés (GPTBot, ClaudeBot, PerplexityBot…). |
-| `sitemap.xml` | généré par MkDocs | Découverte des 16 pages. |
-| `CITATION.cff` | racine | Citation académique, lue par GitHub et Zenodo. |
-
-Rien de tout cela n'est à maintenir à la main : `llms.txt` et `llms-full.txt` sont
-dérivés du contenu réel à chaque build, les balises du frontmatter. **La seule
-chose à renseigner en créant une fiche, c'est `description:`** : une phrase, dans
-l'entête.
-
----
-
-## 11. Licence
-
-L'ensemble du contenu de ce dépôt (fiches, guide, schémas) est publié sous licence
-**[Creative Commons Attribution / Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)**.
-
-Vous êtes libre de le partager et de l'adapter, y compris commercialement, à deux conditions :
-
-- **Attribution** : créditer « Institut du Numérique Responsable / ISIT, Groupe de Travail AIR » et indiquer les modifications apportées.
-- **Partage dans les Mêmes Conditions** : toute œuvre dérivée doit être diffusée sous la même licence.
-
-Ce choix n'est pas arbitraire : le contenu dérive de publications INR/ISIT déjà sous
-CC BY-SA 4.0, dont la clause de partage à l'identique se propage aux travaux dérivés.
-
-En contribuant à ce dépôt, vous acceptez que votre contribution soit diffusée sous cette licence.
-
----
-
-*Contenu fusionnant le Livre Blanc AIR (INR, 2024), le Guide des Bonnes Pratiques AIR (2026) et le Guide d'évaluation de la maturité NR des parties prenantes (INR/ISIT, 2024).*
+*Ce contenu fusionne le Livre Blanc AIR (INR, 2024), le Guide des Bonnes Pratiques AIR (2026) et le Guide d'évaluation de la maturité NR des parties prenantes (INR/ISIT, 2024).*
