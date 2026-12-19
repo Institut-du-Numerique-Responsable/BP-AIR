@@ -211,7 +211,7 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
   Standish Group (*CHAOS Report*, 2002), dont la méthode est discutée et l'âge
   considérable. Mesurez l'usage réel de vos propres fonctionnalités plutôt que de
   reprendre ce pourcentage.
-- **Sobriété technique** — poids des pages (EcoIndex), nombre de requêtes (YellowLab), poids des médias, audits statiques (EcoCode).
+- **Sobriété technique** — poids des pages (EcoIndex), nombre de requêtes (YellowLab), poids des médias, audits statiques (Creedengo, ex-EcoCode).
 - **Durabilité** — rétrocompatibilité, ajustement automatique des ressources, hébergeurs engagés.
 - **Hygiène des environnements** : 25 à 30 % des serveurs d'entreprise tournent
   sans usage depuis au moins six mois
@@ -398,6 +398,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 | 🟢 **Lighthouse plugin EcoIndex** | Audit éco-conception | <https://github.com/cnumr/lighthouse-plugin-ecoindex> |
 | 🟢 **YellowLab Tools** | Requêtes, poids, perfs front | <https://yellowlab.tools/> |
 | **RequestMap** | Cartographie des requêtes | <https://requestmap.webperf.tools/> |
+| 🟢 **Creedengo** (ex-EcoCode) | Analyse statique du code avec SonarQube | <https://github.com/green-code-initiative/creedengo-rules-specifications> |
 | 🟢 **Tanaguru** | Accessibilité (RGAA / WCAG) | — |
 | 🟢 **Skill Accessibilité** (INR) | Génère une déclaration d'accessibilité RGAA conforme au modèle officiel | [Présentation](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | 🟢 **GR491 (INR)** | Référentiel d'éco-conception | <https://gr491.isit-europe.org/> |
