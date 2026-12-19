@@ -11,6 +11,7 @@ contributeurs: []                # rédacteurs (ex. [Prénom Nom])
 reviewers: []
 version: 0.1
 maj: 2026-06-04
+# nouveaute: 2027               # facultatif : affiche l'étiquette « Nouveauté 2027 » en tête de fiche
 fiches_liees: []
 ---
 

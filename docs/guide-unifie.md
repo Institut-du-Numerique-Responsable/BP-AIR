@@ -336,6 +336,8 @@ demande un arbitrage transverse.
 | **C3** Services d'IA sobres | ○ | ○ | ● | ● | ● |
 | **C4** Dette d'intégration | ○ | ○ | ● | ● | ● |
 | **C5** Accessibilité | ○ | ● | ● | | |
+| **C6** Agents autonomes | ○ | ○ | ● | ○ | ● |
+| **C7** Applications créées par prompt | ○ | ● | ● | ○ | ○ |
 | **I1** Infrastructures et environnements | | | ○ | ○ | ● |
 | **I2** Achats responsables | ● | ○ | | | ● |
 | **I3** Résilience et sobriété | ● | ○ | ○ | ○ | ● |
@@ -348,7 +350,7 @@ demande un arbitrage transverse.
 
 ### Par où commencer
 
-Les dix-huit fiches ne se traitent pas de front. Trois séquences possibles selon
+Les vingt fiches ne se traitent pas de front. Trois séquences possibles selon
 votre point de départ.
 
 **Sans mandat.** G1, puis G3 et G2. Obtenir l'arbitrage avant d'engager la mesure,
@@ -359,7 +361,8 @@ référence, la feuille de route en découle, le pilotage la tient dans le temps
 
 **Avec un mandat et des chiffres.** Attaquer par la couche où votre diagnostic
 signale le plus d'écart : I1 et I3 pour l'infrastructure, C1 et C5 pour les services,
-C2 et C4 pour les données et les flux, C3 si l'IA monte en charge, I2 et V1 pour la
+C2 et C4 pour les données et les flux, C3 si l'IA monte en charge, C6 et C7 si des agents ou des applications générées
+apparaissent dans le SI, I2 et V1 pour la
 chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 
 > **L'architecte, ambassadeur du Numérique Responsable.** Au terme du parcours, il

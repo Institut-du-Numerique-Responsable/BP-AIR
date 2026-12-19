@@ -2,7 +2,7 @@
 
 [![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
 [![Version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/BP-AIR?style=flat&label=version&color=2b3a4a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/releases)
-[![Contenu : un guide et 18 fiches](https://img.shields.io/badge/contenu-guide%20%2B%2018%20fiches-2b3a4a?style=flat)](https://institut-du-numerique-responsable.github.io/BP-AIR/#les-fiches-par-theme)
+[![Contenu : un guide et 20 fiches](https://img.shields.io/badge/contenu-guide%20%2B%2020%20fiches-2b3a4a?style=flat)](https://institut-du-numerique-responsable.github.io/BP-AIR/#les-fiches-par-theme)
 [![Licence : CC BY-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--SA%204.0-5f6b7a?style=flat&logo=creativecommons&logoColor=white)](LICENSE)
 
 [![État du déploiement](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/BP-AIR/deploy.yml?branch=main&style=flat&label=d%C3%A9ploiement)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml)
@@ -10,9 +10,9 @@
 [![Dernière mise à jour](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/BP-AIR/main?style=flat&label=derni%C3%A8re%20mise%20%C3%A0%20jour&color=5f6b7a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/commits/main)
 [![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-007c98?style=flat)](CONTRIBUTING.md)
 
-[![Architecture informatique responsable : guide et 18 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
+[![Architecture informatique responsable : guide et 20 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
 
-Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 18 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
+Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
 
 **Lire le guide :** <https://institut-du-numerique-responsable.github.io/BP-AIR/>
 
@@ -34,12 +34,12 @@ Le [guide](https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unif
 |---|---|
 | **Gouvernance et stratégie** | [G1 Mandat](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G1-mandat/) · [G2 Parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G2-parties-prenantes/) · [G3 Objectifs et ODD](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G3-objectifs-odd/) · [G4 Feuille de route](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G4-feuille-de-route/) |
 | **Mesure et diagnostic** | [M1 Diagnostic](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M1-diagnostic/) · [M2 Pilotage et KPI](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M2-pilotage-kpi/) |
-| **Conception sobre** | [C1 Éco-conception des services](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C1-eco-conception-services/) · [C2 Cycle de vie des données](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C2-cycle-vie-donnees/) · [C3 IA sobre](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C3-ia-sobre/) · [C4 Dette d'intégration](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C4-dette-integration/) · [C5 Accessibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C5-accessibilite/) |
+| **Conception sobre** | [C1 Éco-conception des services](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C1-eco-conception-services/) · [C2 Cycle de vie des données](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C2-cycle-vie-donnees/) · [C3 IA sobre](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C3-ia-sobre/) · [C4 Dette d'intégration](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C4-dette-integration/) · [C5 Accessibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C5-accessibilite/) · [C6 Agents autonomes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C6-agents-autonomes/) (nouveauté 2027) · [C7 Applications créées par prompt](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C7-applications-par-prompt/) (nouveauté 2027) |
 | **Infrastructure et matériel** | [I1 Infrastructures et environnements](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I1-infrastructures/) · [I2 Achats responsables](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I2-achats-responsables/) · [I3 Résilience et sobriété](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I3-resilience/) |
 | **Chaîne de valeur** | [V1 Maturité des parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V1-maturite-parties-prenantes/) · [V2 Souveraineté et réversibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V2-souverainete/) |
 | **Déploiement et valorisation** | [D1 Conformité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D1-conformite/) · [D2 Communiquer et valoriser](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D2-communiquer-valoriser/) |
 
-Les 18 fiches portent aujourd'hui le statut `brouillon` : le GT les publie en transparence avant leur validation, et le site l'indique par un bandeau en tête de page.
+Les 20 fiches portent aujourd'hui le statut `brouillon` : le GT les publie en transparence avant leur validation, et le site l'indique par un bandeau en tête de page.
 
 ## Contribuer
 
@@ -121,7 +121,7 @@ Le contenu est sous licence CC BY-SA, qui impose de citer l'INR. Le site aide do
 | Open Graph et Twitter Card | `overrides/main.html` | Affichent un aperçu au partage d'un lien. L'image est `docs/assets/img/og-bp-air.png`. |
 | JSON-LD schema.org | `overrides/main.html` | Déclare l'INR comme éditeur, et chaque fiche comme `TechArticle` avec sa licence et sa date. |
 | `llms.txt` et `llms-full.txt` | générés par `hooks/llms.py` | Fournissent aux assistants IA un index et le texte complet, au format [llmstxt.org](https://llmstxt.org). |
-| `sitemap.xml` | généré par MkDocs | Liste les 21 pages du site. Il est déclaré dans Google Search Console. |
+| `sitemap.xml` | généré par MkDocs | Liste les 23 pages du site. Il est déclaré dans Google Search Console. |
 | IndexNow | clé dans `docs/` | Signale les pages modifiées à Bing et aux moteurs partenaires. |
 | `CITATION.cff` | racine du dépôt | Fournit la citation que GitHub affiche dans « Cite this repository ». |
 

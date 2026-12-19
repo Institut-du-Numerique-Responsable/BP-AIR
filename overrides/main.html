@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {#
+  Étiquette « Nouveauté » : pilotée par le frontmatter `nouveaute` (une année).
   Bandeau de statut : piloté par le frontmatter `statut` de chaque fiche.
   brouillon → avertissement ; en-revue → note ; validé → rien.
   Aucune édition page par page : le bandeau disparaît de lui-même quand le GT
@@ -90,6 +91,9 @@
 {% endblock %}
 
 {% block content %}
+  {% if page.meta and page.meta.nouveaute %}
+    <p class="air-nouveaute"><span class="air-etiquette">Nouveauté {{ page.meta.nouveaute }}</span></p>
+  {% endif %}
   {% if page.meta and page.meta.statut == "brouillon" %}
     <div class="air-statut air-statut--brouillon" role="note">
       <strong>Brouillon</strong> : cette fiche est un document de travail du GT AIR,
