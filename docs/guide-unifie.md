@@ -237,7 +237,7 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
 
 > *« On ne pilote que ce que l'on mesure. »*
 
-L'**[équation de Kaya](https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya)** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
+L'**[équation de Kaya](https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya)** (1990) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
 
 <figure markdown>
   ![Équation de Kaya appliquée au SI : CO₂ = CO₂ par énergie × énergie par calcul × calcul par service × service par valeur × valeur délivrée. Le Product Owner agit sur les services par valeur](assets/img/kaya.svg)
