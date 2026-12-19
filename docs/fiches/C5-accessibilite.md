@@ -23,6 +23,11 @@ Rendre les services utilisables par tous et tirer parti de cette exigence pour
 alléger les interfaces. Traiter l'accessibilité dès la conception : les corrections
 sont alors moins coûteuses et peuvent aussi contribuer à alléger les interfaces.
 
+!!! tip "À retenir"
+    L'accessibilité et la sobriété demandent le même travail. Un service accessible
+    fonctionne sur un terminal ancien et une connexion lente : il retire un motif de
+    renouvellement du matériel.
+
 ## Contexte et enjeux
 
 **Un axe du NR resté sans chantier.** L'accessibilité forme le deuxième des cinq
@@ -66,6 +71,11 @@ Seules les microentreprises, sous ces deux seuils à la fois, sont exemptées. L
 public. Les échéances figurent en [D1](D1-conformite.md).
 
 Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
+
+!!! warning "Point de vigilance"
+    Les outils automatiques détectent moins de la moitié des obstacles : complétez
+    par des tests manuels. Le European Accessibility Act s'applique au secteur privé
+    depuis le 28 juin 2025 ([D1](D1-conformite.md)).
 
 ## Étapes de mise en œuvre
 

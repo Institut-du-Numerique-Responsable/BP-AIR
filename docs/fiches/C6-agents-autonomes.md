@@ -22,6 +22,11 @@ fiches_liees: [C3, C4, I3, D1, M2]
 
 Décider ce qu'un agent d'IA a le droit de faire dans le SI, avec quelles ressources et sous quel contrôle humain. Un agent enchaîne des appels sans qu'une personne valide chaque étape : sans limite écrite, sa consommation et ses erreurs se multiplient avec lui.
 
+!!! tip "À retenir"
+    Un agent reçoit trois limites écrites avant sa mise en service : ce qu'il a le
+    droit de faire, combien de ressources il peut consommer, et comment un humain
+    l'arrête.
+
 ## Contexte et enjeux
 
 Un assistant répond à une question. Un agent poursuit un but : il planifie, appelle des outils, lit le résultat et recommence jusqu'à estimer avoir fini. Une seule demande peut donc déclencher des dizaines d'appels à un modèle et à des services du SI. La fiche [C3](C3-ia-sobre.md) traite la sobriété d'un service d'IA ; celle-ci traite l'autonomie qu'on lui accorde.
@@ -34,6 +39,11 @@ Le Cigref propose de proportionner l'autonomie aux actions confiées
 !!! note "Fiche ouverte en décembre 2026"
     Le GT AIR a retenu ce sujet pour 2027. Cette première version pose le cadre.
     Elle ne contient aucun chiffre : le GT les ajoutera à partir de cas mesurés.
+
+!!! warning "Point de vigilance"
+    Ne donnez jamais à un agent les droits de la personne qui le lance. Toute action
+    irréversible (supprimer, payer, publier) passe par un accord humain. Suivez la
+    consommation totale, pas seulement le coût par tâche.
 
 ## Étapes de mise en œuvre
 

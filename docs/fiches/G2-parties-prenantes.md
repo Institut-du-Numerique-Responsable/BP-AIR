@@ -24,6 +24,10 @@ participation aux décisions. La démarche doit aboutir à une gouvernance clair
 des responsabilités attribuées et à un réseau d'ambassadeurs capable de relayer les
 actions.
 
+!!! tip "À retenir"
+    Aucun architecte ni référent ne décide seul. Chaque acteur doit connaître son
+    rôle, disposer de temps et recevoir une réponse quand il signale une contrainte.
+
 ## Contexte et enjeux
 
 Le numérique responsable concerne les choix d'investissement, la conception des
@@ -55,6 +59,10 @@ contrainte. Voir le [guide](../guide-unifie.md#22-pilier-1-gouvernance-et-aligne
 | **RSE** | Relier les actions aux objectifs et aux indicateurs de l'organisation | Impacts environnementaux et sociaux |
 | **Ressources humaines** | Organiser la formation et reconnaître les rôles | Compétences et temps consacré |
 | **Communication** | Rendre compte des résultats à partir de preuves | Crédibilité et prévention du greenwashing |
+
+!!! warning "Point de vigilance"
+    La présence à un atelier ne vaut pas un engagement. Un ambassadeur sans temps
+    alloué ni pouvoir d'action ne relaie rien : faites inscrire sa mission.
 
 ## Étapes de mise en œuvre
 

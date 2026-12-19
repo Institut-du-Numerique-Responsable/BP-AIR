@@ -23,6 +23,10 @@ Rester capable de changer de fournisseur, de récupérer ses données et de maî
 où elles résident. Traiter la souveraineté comme une propriété d'architecture qui se
 mesure et s'exerce, au-delà des seules clauses contractuelles.
 
+!!! tip "À retenir"
+    La réversibilité se prouve par un exercice d'export, pas par une clause. Estimez
+    le coût de sortie avant la signature, quand vous pouvez encore négocier.
+
 ## Contexte et enjeux
 
 **Le verrouillage ne se joue pas sur le calcul.** Migrer des machines virtuelles
@@ -56,6 +60,11 @@ négociation à vos achats ([D1](D1-conformite.md)).
 formats interopérables réduisent les conversions, les couches d'adaptation et les
 duplications de données. Ce que vous gagnez en liberté de mouvement, vous le gagnez
 aussi en flux supprimés ([C4](C4-dette-integration.md)).
+
+!!! warning "Point de vigilance"
+    La localisation des serveurs ne dit pas quel droit s'applique au fournisseur. Le
+    multicloud multiplie les compétences, les coûts et les surfaces d'attaque : ne
+    l'adoptez pas comme une assurance.
 
 ## Étapes de mise en œuvre
 

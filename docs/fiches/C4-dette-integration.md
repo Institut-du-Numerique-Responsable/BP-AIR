@@ -23,6 +23,10 @@ Identifier et réduire les échanges, les copies de données et les dépendances
 complexifient inutilement le système d'information. Évaluer leurs coûts techniques,
 économiques et environnementaux afin d'éclairer les décisions d'architecture.
 
+!!! tip "À retenir"
+    Rationalisez les flux avant d'acheter un outil d'intégration. Commencez par une
+    cartographie des échanges, avec un propriétaire pour chacun.
+
 ## Contexte et enjeux
 
 La dette d'intégration apparaît lorsque les échanges s'accumulent, évoluent sans
@@ -48,6 +52,11 @@ cependant multiplier les communications réseau, les instances et les données
 techniques sans bénéfice équivalent.
 
 Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).
+
+!!! warning "Point de vigilance"
+    Ne supprimez pas un flux parce que personne ne le revendique. Observez son
+    trafic, faites valider ses consommateurs et prévoyez une procédure de
+    rétablissement.
 
 ## Étapes de mise en œuvre
 

@@ -21,6 +21,11 @@ fiches_liees: [G4, C1, D2]
 
 Déployer concrètement les chantiers tout en garantissant le respect des standards NR : l'architecte passe de concepteur à coach et contrôleur.
 
+!!! tip "À retenir"
+    Les dix textes demandent les mêmes livrables : un inventaire, une traçabilité et
+    des preuves archivées. Construisez-les une fois et servez-les à plusieurs
+    réglementations.
+
 ## Contexte et enjeux
 
 La conformité se vérifie, elle ne se décrète pas. Des standards définis sans outillage de contrôle restent lettre morte ; un contrôle vécu comme friction est rejeté. Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).
@@ -37,7 +42,7 @@ argument.
 |---|---|---|---|
 | **AI Act**, règlement (UE) 2024/1689 | Fournisseurs et **déployeurs** de systèmes d'IA | Interdictions et obligations GPAI déjà applicables ; **application générale au 2 août 2026** ; exigences substantielles pour le haut risque annexe III repoussées au **2 décembre 2027** par l'omnibus numérique (règlement (UE) 2026/1744), annexe I au **2 août 2028** | Inventaire des systèmes d'IA, classification par niveau de risque, transparence envers les utilisateurs, traçabilité. Voir [C3](C3-ia-sobre.md) |
 | **CSRD** et normes **ESRS** | Après l'omnibus, seuils **cumulatifs** : plus de 1 000 salariés **et** plus de 450 M€ de CA | Vague 1 inchangée (rapport 2025 sur l'exercice 2024) ; **vague 2 : premier rapport en 2028** sur l'exercice 2027 ; ESRS révisés obligatoires pour les exercices ouverts en 2027 | Le SI devient fournisseur de données extra-financières auditables : traçabilité des consommations, périmètre Scope 3, fraîcheur des chiffres. Voir [M2](M2-pilotage-kpi.md) |
-| **Loi REEN** (2021-1485), art. 35 | Communes et EPCI de **plus de 50 000 habitants** | Programme de travail depuis le 1<sup>er</sup> janvier 2023 ; **stratégie numérique responsable depuis 2025** | Stratégie formalisée, publiée et pilotée, pas une intention |
+| **[Loi REEN](https://fr.wiki.isit-europe.org/nr/Loi_REEN)** (2021-1485), art. 35 | Communes et EPCI de **plus de 50 000 habitants** | Programme de travail depuis le 1<sup>er</sup> janvier 2023 ; **stratégie numérique responsable depuis 2025** | Stratégie formalisée, publiée et pilotée, pas une intention |
 | **RGESN** (ARCEP / ARCOM), prévu par l'article 25 de la loi REEN | Tout service numérique, public ou privé. **Application volontaire** : le référentiel n'est pas obligatoire au sens réglementaire | Publié en **mai 2024**. L'incitation est forte, et le GT s'attend à ce qu'il devienne réglementaire | Grille d'audit exploitable telle quelle, et **déclaration d'écoconception** à publier pour rendre la démarche visible. S'y conformer dès maintenant évite un chantier sous contrainte. Voir [C1](C1-eco-conception-services.md) |
 | **European Accessibility Act**, directive (UE) 2019/882 transposée par le décret 2023-931 | **Secteur privé** : entreprises fournissant un service B2C couvert, dès 10 salariés **ou** plus de 2 M€ de CA ou de total de bilan (seules les microentreprises sous ces deux seuils sont exemptées) (e-commerce, banque, transport, télécoms, médias, livres numériques) | **Depuis le 28 juin 2025** | L'accessibilité passe d'exigence de qualité à obligation légale sanctionnée. Audit RGAA / WCAG des parcours concernés |
 | **RGAA** | Secteur public et organismes délégataires | En vigueur | Déclaration d'accessibilité, plan pluriannuel, audit |

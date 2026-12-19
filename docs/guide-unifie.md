@@ -53,6 +53,12 @@ que toute optimisation de code, ce qui déplace le sujet du développeur vers l'
 décide chez vos fournisseurs, donc votre chaîne de valeur devient un terrain
 d'architecture ([V1](fiches/V1-maturite-parties-prenantes.md)).
 
+!!! warning "Point de vigilance"
+    Ces deux chiffres sont des moyennes : la France entière pour le premier, toutes
+    les entreprises déclarantes pour le second. La part de la fabrication passe de
+    78 % à 60 % selon que l'étude compte ou non les centres de données situés à
+    l'étranger. Mesurez vos propres parts en [M1](fiches/M1-diagnostic.md).
+
 ### Le périmètre a changé d'échelle
 
 Les premières démarches de numérique responsable se concentraient souvent sur la
@@ -195,6 +201,12 @@ type d'équipement et l'intensité carbone de l'électricité consommée. Le seu
 2. **Critères environnementaux (Green IT)** — durables, réparables (Indice de Réparabilité, TCO / EPEAT).
 3. **Responsabilité sociale** — droits humains dans la chaîne, inclusion (ESAT).
 
+!!! tip "À retenir"
+    Prolonger la durée de vie d'un équipement est le premier levier : sa fabrication
+    pèse plus que son utilisation. Avant d'acheter, vérifiez dans l'ordre :
+    prolonger, réparer, réaffecter, reconditionné
+    ([I2](fiches/I2-achats-responsables.md)).
+
 En aval, gestion des **DEEE** et **économie circulaire locale** au-delà de la simple conformité.
 
 <figure markdown>
@@ -225,7 +237,7 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
 
 > *« On ne pilote que ce que l'on mesure. »*
 
-L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
+L'**[équation de Kaya](https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya)** (1990) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
 
 <figure markdown>
   ![Équation de Kaya appliquée au SI : CO₂ = CO₂ par énergie × énergie par calcul × calcul par service × service par valeur × valeur délivrée. Le Product Owner agit sur les services par valeur](assets/img/kaya.svg)
@@ -235,6 +247,12 @@ L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux 
 **Le Product Owner agit sur la sobriété.** En priorisant le backlog, il décide combien de services sont nécessaires pour délivrer la valeur attendue. Avant d'ajouter une fonctionnalité, il applique la règle des 3U, puis cherche si la même valeur est possible avec l'existant ([C1](fiches/C1-eco-conception-services.md)).
 
 **L'équipe technique agit sur l'efficacité.** Délivrer plus de services avec la même unité de calcul amortit mieux le matériel. Le CO₂ total ne baisse toutefois que si les services ajoutés n'absorbent pas le gain. La formule part de l'énergie consommée : la fabrication du matériel se compte à part ([M1](fiches/M1-diagnostic.md)).
+
+!!! warning "Point de vigilance"
+    L'équation de Kaya part de l'énergie consommée. Elle ne compte pas la
+    fabrication du matériel, qui pèse pourtant 60 % de l'empreinte carbone du
+    numérique en France. Suivez à part la durée de vie des équipements
+    ([M2](fiches/M2-pilotage-kpi.md)).
 
 Un bon **KPI NR** croise quatre dimensions : les **5 axes du NR**, le **cycle de vie**, le **découpage en couches**, le triptyque **People / Planet / Profit**.
 
@@ -353,6 +371,10 @@ demande un arbitrage transverse.
 Les vingt fiches ne se traitent pas de front. Trois séquences possibles selon
 votre point de départ.
 
+!!! tip "À retenir"
+    Sans mandat, commencez par [G1](fiches/G1-mandat.md). Un diagnostic sans
+    commanditaire produit des chiffres que personne ne reprend.
+
 **Sans mandat.** G1, puis G3 et G2. Obtenir l'arbitrage avant d'engager la mesure,
 faute de quoi le diagnostic produit des chiffres que personne ne reprend.
 
@@ -441,26 +463,29 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
   <figcaption>Les trois scopes du Bilan GES (GHG Protocol / ISO 14064) : émissions directes (Scope 1), indirectes liées à l'énergie (Scope 2), et indirectes de la chaîne de valeur (Scope 3, 75 % en moyenne selon le CDP).</figcaption>
 </figure>
 
+Les termes en lien renvoient à leur définition dans le [Wiki du Numérique Responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l'INR.
+
 | Terme | Définition |
 |---|---|
-| **ACV** | Analyse du Cycle de Vie — impacts sur toutes les phases (fabrication, distribution, usage, fin de vie). |
-| **Dark data** | Données conservées sans création de valeur (~52 % d'un SI). |
-| **DEEE** | Déchets d'Équipements Électriques et Électroniques. |
-| **Éco-conception** | Intégration des critères environnementaux dès la conception. |
+| **[AIR](https://fr.wiki.isit-europe.org/nr/Architecture_Informatique_Responsable)** | Architecture Informatique Responsable : nom du groupe de travail de l'INR qui écrit ce guide, et de la démarche qu'il décrit. |
+| **[ACV](https://fr.wiki.isit-europe.org/nr/Analyse_du_Cycle_de_Vie)** | Analyse du Cycle de Vie — impacts sur toutes les phases (fabrication, distribution, usage, fin de vie). |
+| **[Dark data](https://fr.wiki.isit-europe.org/nr/Dark_Data)** | Données conservées sans création de valeur (~52 % d'un SI). |
+| **[DEEE](https://fr.wiki.isit-europe.org/nr/DEEE)** | Déchets d'Équipements Électriques et Électroniques. |
+| **[Éco-conception](https://fr.wiki.isit-europe.org/nr/Ecoconception)** | Intégration des critères environnementaux dès la conception. |
 | **ESN** | Entreprise de Services du Numérique. |
-| **GES / GHG** | Gaz à Effet de Serre / Greenhouse Gas Protocol (Scopes 1, 2, 3). |
-| **Maturité (vs performance)** | Capacité à connaître et faire respecter les meilleures pratiques. |
-| **NR** | Numérique Responsable. |
-| **ODD** | Objectifs de Développement Durable (ONU, 17). |
+| **[GES](https://fr.wiki.isit-europe.org/nr/GES) / [GHG](https://fr.wiki.isit-europe.org/nr/GHG_Protocol)** | Gaz à Effet de Serre / Greenhouse Gas Protocol (Scopes 1, 2, 3). |
+| **[Maturité](https://fr.wiki.isit-europe.org/nr/Maturit%C3%A9_Num%C3%A9rique_Responsable) (vs performance)** | Capacité à connaître et faire respecter les meilleures pratiques. |
+| **[NR](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable)** | Numérique Responsable. |
+| **[ODD](https://fr.wiki.isit-europe.org/nr/ODD)** | Objectifs de Développement Durable (ONU, 17). |
 | **ONR** | Objectifs Numérique Responsable, déclinaison des ambitions NR en objectifs pilotables. |
 | **OKR** | *Objectives and Key Results* — objectifs et résultats clés. |
-| **PUE** | Power Usage Effectiveness — efficacité énergétique d'un datacenter. |
+| **[PUE](https://fr.wiki.isit-europe.org/nr/PUE)** | Power Usage Effectiveness — efficacité énergétique d'un datacenter. |
 | **RFI / RFP** | Request For Information (maturité) / Request For Proposal (performance, contractuel). |
-| **RGAA / WCAG** | Référentiels d'accessibilité (français / international). |
-| **RGESN** | Référentiel Général d'Écoconception des Services Numériques. |
-| **ROT** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
-| **Règle des 3U** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
-| **Scope 3** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
+| **[RGAA](https://fr.wiki.isit-europe.org/nr/RGAA) / [WCAG](https://fr.wiki.isit-europe.org/nr/WCAG)** | Référentiels d'accessibilité (français / international). |
+| **[RGESN](https://fr.wiki.isit-europe.org/nr/RGESN)** | Référentiel Général d'Écoconception des Services Numériques. |
+| **[ROT](https://fr.wiki.isit-europe.org/nr/Donn%C3%A9es_ROT)** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
+| **[Règle des 3U](https://fr.wiki.isit-europe.org/nr/3U)** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
+| **[Scope 3](https://fr.wiki.isit-europe.org/nr/Scope_3)** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
 | **TTL** | Time To Live — durée de vie programmée d'un environnement. |
 | **VUCA** | Volatile, Uncertain, Complex, Ambiguous. |
 

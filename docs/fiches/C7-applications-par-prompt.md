@@ -22,6 +22,10 @@ fiches_liees: [C1, C4, C5, C6, I3]
 
 Garder la maîtrise des applications qu'une personne obtient en décrivant son besoin à une IA. Chaque application reçoit un responsable, des vérifications proportionnées à son usage et une date de revue ou de retrait.
 
+!!! tip "À retenir"
+    Générer une application coûte peu, la maintenir coûte autant qu'avant. Chaque
+    application partagée reçoit un responsable et une date de revue.
+
 ## Contexte et enjeux
 
 Générer une application demande aujourd'hui quelques phrases. Un collaborateur d'un métier peut produire un outil en une heure, sans passer par la DSI. Le coût de création s'effondre ; le coût de maintenance, lui, reste entier. Le code doit toujours être compris, testé, corrigé, sécurisé, hébergé, puis retiré.
@@ -33,6 +37,10 @@ Interdire ne fonctionne pas : la pratique existe déjà. Cette fiche propose un 
 !!! note "Fiche ouverte en décembre 2026"
     Le GT AIR a retenu ce sujet pour 2027. Cette première version pose le cadre.
     Elle ne contient aucun chiffre : le GT les ajoutera à partir de cas mesurés.
+
+!!! warning "Point de vigilance"
+    Interdire la pratique la pousse hors de vue. Un code que personne d'autre que
+    son auteur ne sait relire reste un prototype : ne le partagez pas.
 
 ## Étapes de mise en œuvre
 

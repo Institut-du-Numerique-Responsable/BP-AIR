@@ -21,11 +21,20 @@ fiches_liees: [M2, D1, V1]
 
 Rendre compte des progrès en interne et à l'extérieur, renforcer la culture de l'organisation et valoriser les équipes, sans exagérer les résultats.
 
+!!! tip "À retenir"
+    Reliez chaque affirmation à un indicateur, à son périmètre, à sa date et à sa
+    méthode. Dites aussi ce qui n'a pas marché : une limite avouée rend le reste
+    crédible.
+
 ## Contexte et enjeux
 
 Communiquer avant d'avoir des preuves relève du greenwashing et coûte la crédibilité de la démarche. Le label vient consacrer une démarche réelle ; il ne la remplace pas. Valoriser les équipes techniques entretient leur motivation et donne envie de les rejoindre. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
 
 Une communication crédible dit ce qui a été mesuré, sur quel périmètre, à quelle date et avec quelle méthode. Elle dit aussi ce qui n'a pas marché. Un lecteur qui trouve une limite avouée croit le reste.
+
+!!! warning "Point de vigilance"
+    Écartez les affirmations globales, comme « vert » ou « neutre », qu'aucune
+    mesure ne soutient. Ne communiquez pas avant d'avoir des preuves.
 
 ## Étapes de mise en œuvre
 
