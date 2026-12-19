@@ -66,3 +66,24 @@
   border-color: var(--md-primary-fg-color);
   background: var(--md-code-bg-color);
 }
+
+/* Palette gris bleuté, commune au site et aux schémas (primary/accent: custom) */
+:root {
+  --md-primary-fg-color: #2b3a4a;
+  --md-primary-fg-color--light: #55677a;
+  --md-primary-fg-color--dark: #1f2a36;
+  --md-accent-fg-color: #3d6d9b;
+  --md-accent-fg-color--transparent: #3d6d9b1a;
+}
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #2f5f8a;
+}
+[data-md-color-scheme="slate"] {
+  --md-hue: 212;
+  --md-typeset-a-color: #9dbbd8;
+  --md-accent-fg-color: #c3d8ec;
+  --md-accent-fg-color--transparent: #c3d8ec1a;
+}
+.air-statut--revue {
+  border-color: var(--md-typeset-a-color);
+}
