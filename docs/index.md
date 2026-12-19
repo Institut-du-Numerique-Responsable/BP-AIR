@@ -34,6 +34,6 @@ Ce site rassemble deux niveaux de lecture :
 
 ## Contribuer
 
-Chaque fiche s'édite en Markdown, directement sur GitHub (bouton crayon ou touche `.` pour l'éditeur web). Voir le [guide de contribution](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/blob/main/CONTRIBUTING.md) et le modèle de fiche dans le dépôt. Le site se reconstruit automatiquement à chaque modification validée.
+Chaque fiche s'édite en Markdown, directement sur GitHub (bouton crayon ou touche `.` pour l'éditeur web). Voir le [guide de contribution](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/blob/main/CONTRIBUTING.md) et le modèle de fiche dans le dépôt. Le site se reconstruit automatiquement à chaque modification validée.
 
 > **Principes directeurs transversaux** — Approche holistique · Démarche itérative (*Mesurer → Agir → Apprendre → Ajuster*) · Pilotage par la valeur · Gouvernance collaborative.

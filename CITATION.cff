@@ -25,8 +25,8 @@ authors:
     name: "benoittisserand"
   - alias: "onyrakotoarivelo"
     name: "onyrakotoarivelo"
-repository-code: "https://github.com/Institut-du-Numerique-Responsable/BP-AIR"
-url: "https://institut-du-numerique-responsable.github.io/BP-AIR/"
+repository-code: "https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable"
+url: "https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/"
 license: CC-BY-SA-4.0
 version: "1.1.0"
 date-released: 2026-12-19

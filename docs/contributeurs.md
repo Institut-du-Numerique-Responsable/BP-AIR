@@ -71,17 +71,17 @@ n'engagent pas leur employeur.
 
 Les contributions apportées directement au dépôt (fiches, corrections, schémas) sont
 listées automatiquement par GitHub :
-[page Contributors du dépôt](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/graphs/contributors).
+[page Contributors du dépôt](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/graphs/contributors).
 
 Chaque fiche indique par ailleurs ses `contributeurs` et `reviewers` dans son entête.
 
 ## Citer ce travail
 
 Les métadonnées de citation sont maintenues dans le fichier
-[`CITATION.cff`](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/blob/main/CITATION.cff)
+[`CITATION.cff`](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/blob/main/CITATION.cff)
 à la racine du dépôt.
 
 ## Une correction ?
 
-Nom, organisation ou rôle inexact ? [Ouvrez une issue](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/issues/new)
+Nom, organisation ou rôle inexact ? [Ouvrez une issue](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/issues/new)
 ou proposez directement une Pull Request sur ce fichier.
