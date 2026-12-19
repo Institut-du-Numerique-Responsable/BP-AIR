@@ -39,6 +39,11 @@
   display: block;
 }
 
+/* Logo INR dans l'en-tête : plus haut que l'icône par défaut pour rester lisible */
+.md-header__button.md-logo img {
+  height: 1.9rem;
+}
+
 /* Bandeau d'accueil */
 .air-hero {
   text-align: center;
