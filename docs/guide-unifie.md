@@ -463,26 +463,29 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
   <figcaption>Les trois scopes du Bilan GES (GHG Protocol / ISO 14064) : émissions directes (Scope 1), indirectes liées à l'énergie (Scope 2), et indirectes de la chaîne de valeur (Scope 3, 75 % en moyenne selon le CDP).</figcaption>
 </figure>
 
+Les termes en lien renvoient à leur définition dans le [Wiki du Numérique Responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l'INR.
+
 | Terme | Définition |
 |---|---|
-| **ACV** | Analyse du Cycle de Vie — impacts sur toutes les phases (fabrication, distribution, usage, fin de vie). |
-| **Dark data** | Données conservées sans création de valeur (~52 % d'un SI). |
-| **DEEE** | Déchets d'Équipements Électriques et Électroniques. |
-| **Éco-conception** | Intégration des critères environnementaux dès la conception. |
+| **AIR** | Architecture Informatique Responsable : nom du groupe de travail de l'INR qui écrit ce guide, et de la démarche qu'il décrit. |
+| **[ACV](https://fr.wiki.isit-europe.org/nr/Analyse_du_Cycle_de_Vie)** | Analyse du Cycle de Vie — impacts sur toutes les phases (fabrication, distribution, usage, fin de vie). |
+| **[Dark data](https://fr.wiki.isit-europe.org/nr/Dark_Data)** | Données conservées sans création de valeur (~52 % d'un SI). |
+| **[DEEE](https://fr.wiki.isit-europe.org/nr/DEEE)** | Déchets d'Équipements Électriques et Électroniques. |
+| **[Éco-conception](https://fr.wiki.isit-europe.org/nr/Ecoconception)** | Intégration des critères environnementaux dès la conception. |
 | **ESN** | Entreprise de Services du Numérique. |
-| **GES / GHG** | Gaz à Effet de Serre / Greenhouse Gas Protocol (Scopes 1, 2, 3). |
+| **[GES](https://fr.wiki.isit-europe.org/nr/GES) / [GHG](https://fr.wiki.isit-europe.org/nr/GHG_Protocol)** | Gaz à Effet de Serre / Greenhouse Gas Protocol (Scopes 1, 2, 3). |
 | **Maturité (vs performance)** | Capacité à connaître et faire respecter les meilleures pratiques. |
-| **NR** | Numérique Responsable. |
-| **ODD** | Objectifs de Développement Durable (ONU, 17). |
+| **[NR](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable)** | Numérique Responsable. |
+| **[ODD](https://fr.wiki.isit-europe.org/nr/ODD)** | Objectifs de Développement Durable (ONU, 17). |
 | **ONR** | Objectifs Numérique Responsable, déclinaison des ambitions NR en objectifs pilotables. |
 | **OKR** | *Objectives and Key Results* — objectifs et résultats clés. |
-| **PUE** | Power Usage Effectiveness — efficacité énergétique d'un datacenter. |
+| **[PUE](https://fr.wiki.isit-europe.org/nr/PUE)** | Power Usage Effectiveness — efficacité énergétique d'un datacenter. |
 | **RFI / RFP** | Request For Information (maturité) / Request For Proposal (performance, contractuel). |
-| **RGAA / WCAG** | Référentiels d'accessibilité (français / international). |
-| **RGESN** | Référentiel Général d'Écoconception des Services Numériques. |
+| **[RGAA](https://fr.wiki.isit-europe.org/nr/RGAA) / [WCAG](https://fr.wiki.isit-europe.org/nr/WCAG)** | Référentiels d'accessibilité (français / international). |
+| **[RGESN](https://fr.wiki.isit-europe.org/nr/RGESN)** | Référentiel Général d'Écoconception des Services Numériques. |
 | **ROT** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
-| **Règle des 3U** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
-| **Scope 3** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
+| **[Règle des 3U](https://fr.wiki.isit-europe.org/nr/3U)** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
+| **[Scope 3](https://fr.wiki.isit-europe.org/nr/GHG_Protocol)** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
 | **TTL** | Time To Live — durée de vie programmée d'un environnement. |
 | **VUCA** | Volatile, Uncertain, Complex, Ambiguous. |
 

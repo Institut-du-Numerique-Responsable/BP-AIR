@@ -12,9 +12,11 @@
 
 [![Architecture informatique responsable : guide et 20 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
 
-Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
+**AIR** signifie **Architecture Informatique Responsable**, et BP-AIR rassemble les bonnes pratiques de cette démarche. Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
 
 **Lire le guide :** <https://institut-du-numerique-responsable.github.io/BP-AIR/>
+
+**Vocabulaire :** le [Wiki du Numérique Responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l'INR définit les termes du domaine, comme le [numérique responsable](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable), l'[écoconception](https://fr.wiki.isit-europe.org/nr/Ecoconception), la [sobriété numérique](https://fr.wiki.isit-europe.org/nr/Sobri%C3%A9t%C3%A9_Num%C3%A9rique) ou la [règle des 3U](https://fr.wiki.isit-europe.org/nr/3U). Le [glossaire du guide](https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/#5-glossaire) y renvoie terme par terme.
 
 ## Sommaire
 
