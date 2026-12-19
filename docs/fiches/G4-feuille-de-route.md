@@ -8,8 +8,8 @@ statut: brouillon
 proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
-version: 0.1
-maj: 2026-08-28
+version: 0.2
+maj: 2026-12-19
 fiches_liees: [G3, M1, I2, D1]
 ---
 
@@ -19,30 +19,53 @@ fiches_liees: [G3, M1, I2, D1]
 
 ## Objectif
 
-Transformer diagnostic et objectifs en un plan d'action concret, budgété, planifié — puis obtenir l'engagement formel qui en fait un projet d'entreprise officiel.
+Transformer le diagnostic et les objectifs en un plan d'action budgété, daté et attribué, puis obtenir la décision qui l'inscrit au budget et au schéma directeur.
 
 ## Contexte et enjeux
 
-Un plan technocratique non relié à la valeur métier est rejeté en CODIR. La feuille de route fait le pont entre le diagnostic ([M1](M1-diagnostic.md)) et la mise en œuvre. Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).
+La feuille de route relie le diagnostic ([M1](M1-diagnostic.md)) et les objectifs ([G3](G3-objectifs-odd.md)) à la mise en œuvre. Un comité de direction rejette un plan qui aligne des chantiers techniques sans dire ce que l'organisation y gagne. Il finance un plan qui présente, pour chaque action, un gain, un coût, un responsable et une date. Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).
+
+Deux écueils se répondent. Un plan détaillé à trois ans devient faux en six mois. Un plan sans engagement au-delà de l'année interdit les chantiers de fond, comme un décommissionnement ou une migration. Une feuille de route tient quand elle fixe des objectifs stables sur plusieurs années et révise ses actions chaque année.
 
 ## Étapes de mise en œuvre
 
-1. Animer des ateliers de **priorisation** (matrice impact / effort) des chantiers techniques : décommissionnement, refactoring, migration, standards futurs.
-2. Évaluer **coûts, délais, risques et gains** de chaque action.
-3. Rédiger des **fiches actions** assignées à des pilotes ; intégrer au **schéma directeur** et au budget annuel.
-4. Élaborer une **politique d'achats numériques responsables** (clauses NR dans les CCTP/CCAP — voir [I2](I2-achats-responsables.md)).
-5. Préparer un **Executive Summary** orienté **ROI** et le défendre en CODIR (économies d'énergie, de licences, dette technique, résilience, attractivité talents).
+1. **Lister les actions candidates.** Partir des écarts du diagnostic et des objectifs retenus en G3. Couvrir toutes les couches : gouvernance, métier, applications, données, infrastructure. Exemples : décommissionner une application, prolonger la durée de vie d'un parc, nettoyer un entrepôt de données, ajouter des contrôles dans la chaîne d'intégration.
+
+2. **Évaluer chaque action.** Estimer le gain attendu (environnemental, financier, conformité, risque évité), le coût, la durée, les dépendances et le risque. Écrire l'hypothèse derrière chaque estimation.
+
+3. **Prioriser en atelier.** Placer les actions sur une matrice impact et effort avec les métiers, les achats et l'exploitation. Retenir d'abord quelques actions à fort impact et faible effort : elles financent la suite et lui donnent du crédit.
+
+4. **Rédiger une fiche par action.** Y inscrire le pilote, l'objectif mesurable, l'indicateur et sa valeur de départ, le budget, les jalons et les dépendances.
+
+5. **Ordonner dans le temps.** Répartir les actions sur trois ans : la première année par trimestre, les deux suivantes par semestre. Vérifier que la charge reste compatible avec les projets déjà engagés.
+
+6. **Inscrire le plan dans les circuits existants.** Intégrer les actions au schéma directeur et au budget annuel. Rédiger la politique d'achats numériques responsables avec les Achats ([I2](I2-achats-responsables.md)).
+
+7. **Faire décider.** Présenter à la direction une synthèse de deux pages qui traduit les gains en langage financier : énergie, licences, matériel, dette technique, risque réglementaire. Demander le vote du budget de la première année.
+
+8. **Réviser chaque année.** Comparer les résultats aux objectifs avec le tableau de bord ([M2](M2-pilotage-kpi.md)), retirer les actions sans effet, ajouter celles que le terrain fait remonter.
+
+## Livrables attendus
+
+- une liste d'actions évaluées et classées ;
+- une fiche par action retenue, avec son pilote et son indicateur ;
+- un calendrier sur trois ans ;
+- un budget de première année, inscrit au budget annuel ;
+- une synthèse pour la direction ;
+- une politique d'achats numériques responsables.
 
 ## Indicateurs et objectifs
 
-- **KPI** : taux de complétion de la feuille de route ; politique d'achats draftée (O/N).
-- ***OKR*** : feuille de route N→N+2 (budget + calendrier) validée ; vote favorable du CODIR à 100 % ; budget N+1 inscrit officiellement ; 100 % des actions assignées à un pilote.
+- **KPI** : part des actions dotées d'un pilote, d'un budget et d'un indicateur ; part des jalons tenus à la date prévue ; part du budget voté engagée ; politique d'achats rédigée (oui ou non).
+- ***OKR*** : la direction valide la feuille de route sur trois ans et inscrit le budget de la première année ; chaque action retenue a un pilote avant le lancement.
 
 ## Pièges à éviter
 
-- Plan technocratique non relié à la valeur métier → rejet en CODIR.
-- Feuille de route figée → préférer des engagements long terme **stables mais révisables**.
-- Oublier de traduire les gains techniques en langage financier.
+- Présenter un plan technique sans lien avec la valeur pour les métiers. Le comité de direction le rejette.
+- Figer le plan. Garder des objectifs stables et réviser les actions chaque année.
+- Laisser une action sans pilote ou sans valeur de départ.
+- Oublier de traduire les gains techniques en euros et en risques.
+- Empiler les actions sans vérifier la charge des équipes.
 
 ## Outils et ressources
 
@@ -60,3 +83,8 @@ Un plan technocratique non relié à la valeur métier est rejeté en CODIR. La 
 - [M1 — Faire l'état des lieux](M1-diagnostic.md)
 - [I2 — Achats numériques responsables](I2-achats-responsables.md)
 - [D1 — Mettre en œuvre et contrôler la conformité](D1-conformite.md)
+
+<!-- Notes de coédition (interne au GT, non publiées sur le site) :
+     Fiche étoffée le 2026-12-19 : étapes détaillées, livrables, objections,
+     objectifs rapportés à une valeur de départ. Ajouts à relire et à valider
+     par le GT. -->

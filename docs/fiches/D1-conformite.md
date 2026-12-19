@@ -27,7 +27,8 @@ La conformité se vérifie, elle ne se décrète pas. Des standards définis san
 
 ## Le cadre réglementaire
 
-Les textes ci-dessous contraignent votre SI, avec des échéances datées. Ces dates
+Les textes ci-dessous encadrent votre SI. Neuf sont obligatoires, avec des échéances
+datées ; le RGESN reste volontaire, mais mieux vaut l'anticiper. Ces dates
 pèsent autant que les obligations : une direction arbitre et budgète un chantier daté
 là où elle repousse un *nice-to-have*. La fiche [G1](G1-mandat.md) y trouve son
 argument.
@@ -37,25 +38,27 @@ argument.
 | **AI Act**, règlement (UE) 2024/1689 | Fournisseurs et **déployeurs** de systèmes d'IA | Interdictions et obligations GPAI déjà applicables ; **application générale au 2 août 2026** ; exigences substantielles pour le haut risque annexe III repoussées au **2 décembre 2027** par l'omnibus numérique (règlement (UE) 2026/1744), annexe I au **2 août 2028** | Inventaire des systèmes d'IA, classification par niveau de risque, transparence envers les utilisateurs, traçabilité. Voir [C3](C3-ia-sobre.md) |
 | **CSRD** et normes **ESRS** | Après l'omnibus, seuils **cumulatifs** : plus de 1 000 salariés **et** plus de 450 M€ de CA | Vague 1 inchangée (rapport 2025 sur l'exercice 2024) ; **vague 2 : premier rapport en 2028** sur l'exercice 2027 ; ESRS révisés obligatoires pour les exercices ouverts en 2027 | Le SI devient fournisseur de données extra-financières auditables : traçabilité des consommations, périmètre Scope 3, fraîcheur des chiffres. Voir [M2](M2-pilotage-kpi.md) |
 | **Loi REEN** (2021-1485), art. 35 | Communes et EPCI de **plus de 50 000 habitants** | Programme de travail depuis le 1<sup>er</sup> janvier 2023 ; **stratégie numérique responsable depuis 2025** | Stratégie formalisée, publiée et pilotée, pas une intention |
-| **RGESN** (ARCEP / ARCOM), article 25 de la loi REEN | Services numériques de l'État et des collectivités de plus de 50 000 habitants | Applicable **depuis 2024** | **Déclaration d'écoconception à publier** sur le service. Grille d'audit exploitable telle quelle. Voir [C1](C1-eco-conception-services.md) |
+| **RGESN** (ARCEP / ARCOM), prévu par l'article 25 de la loi REEN | Tout service numérique, public ou privé. **Application volontaire** : le référentiel n'est pas obligatoire au sens réglementaire | Publié en **mai 2024**. L'incitation est forte, et le GT s'attend à ce qu'il devienne réglementaire | Grille d'audit exploitable telle quelle, et **déclaration d'écoconception** à publier pour rendre la démarche visible. S'y conformer dès maintenant évite un chantier sous contrainte. Voir [C1](C1-eco-conception-services.md) |
 | **European Accessibility Act**, directive (UE) 2019/882 transposée par le décret 2023-931 | **Secteur privé** : entreprises fournissant un service B2C couvert, dès 10 salariés **ou** plus de 2 M€ de CA ou de total de bilan (seules les microentreprises sous ces deux seuils sont exemptées) (e-commerce, banque, transport, télécoms, médias, livres numériques) | **Depuis le 28 juin 2025** | L'accessibilité passe d'exigence de qualité à obligation légale sanctionnée. Audit RGAA / WCAG des parcours concernés |
 | **RGAA** | Secteur public et organismes délégataires | En vigueur | Déclaration d'accessibilité, plan pluriannuel, audit |
 | **RGPD** | Toute organisation traitant des données personnelles | En vigueur | Durées de conservation et droit à l'effacement, le levier juridique des campagnes de purge de [C2](C2-cycle-vie-donnees.md) |
+| **Data Act**, règlement (UE) 2023/2854 | Fournisseurs de services de traitement de données (cloud, SaaS) et leurs clients | Règles de changement de fournisseur applicables **depuis le 12 septembre 2025** ; plus aucuns frais de changement **à partir du 12 janvier 2027** | Clauses de réversibilité, préavis, formats d'export et plan de sortie testé. Voir [V2](V2-souverainete.md) |
+| **DORA**, règlement (UE) 2022/2554 | Entités financières et leurs prestataires de services informatiques | **Depuis le 17 janvier 2025** | Registre des prestataires, stratégies de sortie documentées, tests de résilience. Voir [V2](V2-souverainete.md) et [I3](I3-resilience.md) |
+| **NIS2**, directive (UE) 2022/2555 | Entités essentielles et importantes de 18 secteurs | Transposition attendue au 17 octobre 2024 ; en France, le Parlement a adopté la loi de transposition le **15 décembre 2026** ([Lexing Avocats](https://www.lexing.law/avocats/loi-de-transposition-nis-2-adoptee-les-prochaines-etapes/2026/12/15/)), promulgation et décrets à venir | Gestion des risques, notification des incidents, sécurité de la chaîne d'approvisionnement. Voir [I3](I3-resilience.md) |
 
 !!! warning "Vérifier avant de s'engager"
     Les règlements et directives omnibus de 2025-2026 ont modifié les périmètres et
     les échéances de la CSRD et de l'AI Act, et plusieurs transpositions sont en
-    cours. Faites confirmer l'applicabilité par votre direction juridique avant
+    cours, dont celle de NIS2 en France. Faites confirmer l'applicabilité par votre direction juridique avant
     d'inscrire une échéance dans une feuille de route.
 
-Ces sept textes réclament au fond les mêmes livrables : un **inventaire** (des
+Ces dix textes demandent au fond les mêmes livrables : un **inventaire** (des
 équipements, des données, des systèmes d'IA), une **traçabilité** des mesures et des
 **preuves archivées**. Construisez-les une fois et servez-les à plusieurs
 réglementations, plutôt que d'ouvrir un chantier par texte.
 
-Trois autres textes touchent le SI et sont traités dans les fiches qu'ils concernent :
-le **Data Act** et **DORA** dans [V2](V2-souverainete.md), **NIS2** et **DORA** dans
-[I3](I3-resilience.md).
+Les fiches [V2](V2-souverainete.md) et [I3](I3-resilience.md) détaillent la mise en
+œuvre du **Data Act**, de **DORA** et de **NIS2**.
 
 ## Étapes de mise en œuvre
 

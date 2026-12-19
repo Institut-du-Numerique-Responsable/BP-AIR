@@ -40,9 +40,12 @@ source, l'année et le périmètre d'un chiffre afin de permettre sa vérificati
 
 ### Là où se concentre l'empreinte
 
-**80 % de l'empreinte d'un équipement est figée dès sa fabrication**, avant la
-première mise sous tension. Le **Scope 3**, la chaîne de valeur, porte jusqu'à
-**80 % de l'empreinte globale** d'une organisation.
+**La fabrication des équipements pèse 60 % de l'empreinte carbone du numérique en
+France**, et leur utilisation 40 %
+([ADEME-Arcep, mise à jour de janvier 2025, p. 3](https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf)). Le **Scope 3**, la chaîne
+de valeur, porte en moyenne **75 % des émissions** déclarées par les entreprises,
+tous secteurs confondus
+([CDP, note technique sur le Scope 3, version 3.0, 2024, p. 6](https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/003/504/original/CDP-technical-note-scope-3-relevance-by-sector.pdf)).
 
 Vous en tirez deux conséquences. Allonger la durée de vie du parc pèse plus lourd
 que toute optimisation de code, ce qui déplace le sujet du développeur vers l'acheteur
@@ -60,8 +63,10 @@ d'Information dans son ensemble.**
 
 Trois évolutions ont suivi les premiers travaux du GT.
 
-**La réglementation fixe des dates.** AI Act, CSRD, loi REEN, RGESN, European
-Accessibility Act : les obligations sont datées et opposables. Une direction arbitre
+**La réglementation fixe des dates.** AI Act, CSRD, loi REEN, European
+Accessibility Act : les obligations sont datées et opposables. Le RGESN reste
+d'application volontaire, mais l'incitation est forte et il devrait devenir
+réglementaire. Une direction arbitre
 et budgète un chantier daté là où elle reporte une bonne intention
 ([D1](fiches/D1-conformite.md)).
 
@@ -139,8 +144,7 @@ Toutes les organisations partagent un besoin structurel : **bien gérer des ress
 
 ### 2.3 Pilier 2 — Urbanisation et architecture en couches
 
-L'urbanisation organise et **rationalise** le SI. Si deux outils font la même chose, n'en garder qu'un : simplification, économies de licences, de maintenance, de machines, d'énergie. Une cartographie à jour permet de **réduire de 20 à 30 % les coûts d'exploitation**
-(Forrester, 2021).
+L'urbanisation organise et **rationalise** le SI. Si deux outils font la même chose, n'en garder qu'un : simplification, économies de licences, de maintenance, de machines, d'énergie. Une cartographie à jour montre les doublons et permet de chiffrer l'économie attendue avant de décider.
 
 | Couche | Question | Ce qu'on y trouve |
 |---|---|---|
@@ -180,9 +184,12 @@ La parade : une **gouvernance de la donnée** (catalogue, registre, qualificatio
 
 ### 2.5 Pilier 4 — Cycle de vie du matériel et économie circulaire
 
-**80 % de l'empreinte carbone d'un équipement provient de sa fabrication**
-(ordre de grandeur retenu par l'ADEME pour les terminaux utilisateurs ; la part varie
-selon le type d'équipement et l'intensité carbone du réseau électrique d'usage). Le seul levier vraiment puissant : **l'allongement de la durée de vie** et la **circularité**. Trois axes :
+**La fabrication des équipements pèse 60 % de l'empreinte carbone du numérique en
+France**, et leur utilisation 40 %
+([ADEME-Arcep, mise à jour de janvier 2025, p. 3](https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf)). L'étude de 2022, qui ne
+comptait pas les centres de données situés à l'étranger, donnait 78 %
+([note de synthèse ADEME-Arcep, janvier 2022, p. 5](https://www.arcep.fr/uploads/tx_gspublication/etude-numerique-environnement-ademe-arcep-note-synthese_janv2022.pdf)). La part varie selon le
+type d'équipement et l'intensité carbone de l'électricité consommée. Le seul levier vraiment puissant : **l'allongement de la durée de vie** et la **circularité**. Trois axes :
 
 1. **Réduction à la source** — réutiliser, réparer, reconditionner, prolonger *avant* d'acheter.
 2. **Critères environnementaux (Green IT)** — durables, réparables (Indice de Réparabilité, TCO / EPEAT).
@@ -204,13 +211,15 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
   Standish Group (*CHAOS Report*, 2002), dont la méthode est discutée et l'âge
   considérable. Mesurez l'usage réel de vos propres fonctionnalités plutôt que de
   reprendre ce pourcentage.
-- **Sobriété technique** — poids des pages (EcoIndex), nombre de requêtes (YellowLab), poids des médias, audits statiques (EcoCode).
+- **Sobriété technique** — poids des pages (EcoIndex), nombre de requêtes (YellowLab), poids des médias, audits statiques (Creedengo, ex-EcoCode).
 - **Durabilité** — rétrocompatibilité, ajustement automatique des ressources, hébergeurs engagés.
-- **Hygiène des environnements** : 25 à 30 % des serveurs tournent sans usage, un
-  ordre de grandeur stable depuis les travaux de l'Uptime Institute et d'Anthesis sur
-  les serveurs comateux. Un serveur sous 15 % de charge consomme jusqu'à 60 % de son
-  énergie nominale, la consommation d'un processeur au repos restant élevée.
-  Consolidation : de 30 à 60 % de gain.
+- **Hygiène des environnements** : 25 à 30 % des serveurs d'entreprise tournent
+  sans usage depuis au moins six mois
+  ([Koomey et Taylor, Anthesis, 2017, p. iii](https://info.anthesisgroup.com/hubfs/Website%20PDFs/Comatose-Servers-Redux.pdf)). Un serveur presque inactif
+  consomme encore environ la moitié de sa puissance maximale
+  ([Barroso et Hölzle, *IEEE Computer*, décembre 2007, p. 35](https://research.google/pubs/the-case-for-energy-proportional-computing/)). Ces deux
+  mesures sont anciennes : refaites-les sur votre parc avant de fixer un objectif de
+  consolidation.
 
 ### 2.7 Pilier 6 — Mesure et pilotage (l'équation de Kaya appliquée au SI)
 
@@ -296,8 +305,8 @@ ce sont trois machines pour un service. Un découpage en microservices multiplie
 planchers de ressources réservées. Ces choix se prennent sur un tableau blanc et se
 règlent en équipements ([C4](fiches/C4-dette-integration.md)).
 
-**L'empreinte est engagée avant la mise en service.** 80 % de l'empreinte d'un
-équipement est figée dès sa fabrication. Un serveur ajouté arrive avec sa dette
+**L'empreinte est engagée avant la mise en service.** La fabrication pèse 60 % de
+l'empreinte carbone du numérique en France ([pilier 4](#25-pilier-4-cycle-de-vie-du-materiel-et-economie-circulaire)). Un serveur ajouté arrive avec sa dette
 environnementale constituée, avant d'avoir traité la première requête. Reporter un
 achat vaut mieux qu'optimiser la consommation de la machine achetée.
 
@@ -389,6 +398,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 | 🟢 **Lighthouse plugin EcoIndex** | Audit éco-conception | <https://github.com/cnumr/lighthouse-plugin-ecoindex> |
 | 🟢 **YellowLab Tools** | Requêtes, poids, perfs front | <https://yellowlab.tools/> |
 | **RequestMap** | Cartographie des requêtes | <https://requestmap.webperf.tools/> |
+| 🟢 **Creedengo** (ex-EcoCode) | Analyse statique du code avec SonarQube | <https://github.com/green-code-initiative/creedengo-rules-specifications> |
 | 🟢 **Tanaguru** | Accessibilité (RGAA / WCAG) | — |
 | 🟢 **Skill Accessibilité** (INR) | Génère une déclaration d'accessibilité RGAA conforme au modèle officiel | [Présentation](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | 🟢 **GR491 (INR)** | Référentiel d'éco-conception | <https://gr491.isit-europe.org/> |
@@ -425,7 +435,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 
 <figure markdown>
   ![Les trois scopes d'émissions de GES (GHG Protocol / ISO 14064)](assets/img/arbre-ges-scopes.svg)
-  <figcaption>Les trois scopes du Bilan GES (GHG Protocol / ISO 14064) : émissions directes (Scope 1), indirectes liées à l'énergie (Scope 2), et indirectes de la chaîne de valeur (Scope 3, jusqu'à 80 %).</figcaption>
+  <figcaption>Les trois scopes du Bilan GES (GHG Protocol / ISO 14064) : émissions directes (Scope 1), indirectes liées à l'énergie (Scope 2), et indirectes de la chaîne de valeur (Scope 3, 75 % en moyenne selon le CDP).</figcaption>
 </figure>
 
 | Terme | Définition |
@@ -447,7 +457,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 | **RGESN** | Référentiel Général d'Écoconception des Services Numériques. |
 | **ROT** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
 | **Règle des 3U** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
-| **Scope 3** | Émissions indirectes de la chaîne de valeur (jusqu'à 80 %). |
+| **Scope 3** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
 | **TTL** | Time To Live — durée de vie programmée d'un environnement. |
 | **VUCA** | Volatile, Uncertain, Complex, Ambiguous. |
 

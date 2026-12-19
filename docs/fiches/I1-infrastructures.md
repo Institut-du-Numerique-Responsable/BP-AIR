@@ -2,14 +2,14 @@
 id: I1
 titre: Optimiser infrastructures et environnements
 description: >-
-  Optimiser infrastructures et environnements : 25 à 30 % des serveurs tournent sans usage et un serveur sous-utilisé consomme jusqu'à 60 % de son énergie nominale.
+  Optimiser infrastructures et environnements : 25 à 30 % des serveurs tournent sans usage, et un serveur presque inactif consomme encore la moitié de sa puissance.
 theme: Infrastructure et matériel
 statut: brouillon
 proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [I2, C2, M1]
 ---
 
@@ -19,11 +19,11 @@ fiches_liees: [I2, C2, M1]
 
 ## Objectif
 
-Réduire le gaspillage matériel : **25-30 % des serveurs** tournent sans usage ; un serveur sous-utilisé consomme jusqu'à **60 % de son énergie nominale**.
+Réduire le gaspillage matériel : **25 à 30 % des serveurs** d'entreprise tournent sans usage depuis au moins six mois ([Koomey et Taylor, Anthesis, 2017, p. iii](https://info.anthesisgroup.com/hubfs/Website%20PDFs/Comatose-Servers-Redux.pdf)), et un serveur presque inactif consomme encore environ **la moitié de sa puissance maximale** ([Barroso et Hölzle, *IEEE Computer*, décembre 2007, p. 35](https://research.google/pubs/the-case-for-energy-proportional-computing/)). Ces mesures sont anciennes : refaites-les sur votre parc.
 
 ## Contexte et enjeux
 
-La consolidation peut réduire la consommation de **30 à 60 %**. Le stockage virtuel « indolore » ne l'est pas : multiplier les environnements a un coût réel. Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
+La consolidation réduit le nombre de machines allumées, et son gain se mesure sur votre parc, avant et après. Le stockage virtuel « indolore » ne l'est pas : multiplier les environnements a un coût réel. Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
 
 ## Étapes de mise en œuvre
 
@@ -40,7 +40,7 @@ La consolidation peut réduire la consommation de **30 à 60 %**. Le stockage vi
 ## Indicateurs et objectifs
 
 - **KPI** : taux d'usage réel des ressources allouées ; nombre d'environnements décommissionnés.
-- ***OKR*** : −15 % de consommation énergétique datacenter via les actions de sobriété (consolidation : −30 à −60 % possibles).
+- ***OKR*** : −15 % de consommation énergétique datacenter via les actions de sobriété.
 
 ## Pièges à éviter
 
