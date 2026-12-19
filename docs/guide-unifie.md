@@ -215,12 +215,16 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
 
 > *« On ne pilote que ce que l'on mesure. »*
 
-L'**équation de Kaya** (1993) transposée au SI relie population des utilisateurs, volume de services, valeur produite, consommation d'énergie, intensité carbone. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**.
+L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
 
 <figure markdown>
-  ![L'équation de Kaya appliquée au SI](assets/img/kaya.svg)
-  <figcaption>L'équation de Kaya appliquée au SI : quatre leviers d'action — intensité carbone, efficience énergétique, efficacité et sobriété du SI.</figcaption>
+  ![Équation de Kaya appliquée au SI : CO₂ = CO₂ par énergie × énergie par calcul × calcul par service × service par valeur × valeur délivrée. Le Product Owner agit sur les services par valeur](assets/img/kaya.svg)
+  <figcaption>L'équation de Kaya appliquée au SI : quatre leviers d'action — intensité carbone, efficience énergétique, efficacité et sobriété du SI — au service d'une même valeur délivrée.</figcaption>
 </figure>
+
+**Le Product Owner agit sur la sobriété.** En priorisant le backlog, il décide combien de services sont nécessaires pour délivrer la valeur attendue. Avant d'ajouter une fonctionnalité, il applique la règle des 3U, puis cherche si la même valeur est possible avec l'existant ([C1](fiches/C1-eco-conception-services.md)).
+
+**L'équipe technique agit sur l'efficacité.** Délivrer plus de services avec la même unité de calcul amortit mieux le matériel. Le CO₂ total ne baisse toutefois que si les services ajoutés n'absorbent pas le gain. La formule part de l'énergie consommée : la fabrication du matériel se compte à part ([M1](fiches/M1-diagnostic.md)).
 
 Un bon **KPI NR** croise quatre dimensions : les **5 axes du NR**, le **cycle de vie**, le **découpage en couches**, le triptyque **People / Planet / Profit**.
 
