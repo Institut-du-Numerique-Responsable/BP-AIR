@@ -1,4 +1,4 @@
-# BP-AIR : fiches de bonnes pratiques pour des architectures informatiques responsables
+# Architecture Informatique Responsable : guide et fiches de bonnes pratiques
 
 [![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/)
 [![Version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/architecture-informatique-responsable?style=flat&label=version&color=2b3a4a)](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/releases)
@@ -12,7 +12,7 @@
 
 [![Architecture informatique responsable : guide et 20 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/)
 
-**AIR** signifie **Architecture Informatique Responsable**, et BP-AIR rassemble les bonnes pratiques de cette démarche. Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
+**AIR** signifie **Architecture Informatique Responsable**. Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
 
 **Lire le guide :** <https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/>
 
@@ -135,7 +135,7 @@ Le fichier `docs/robots.txt` est publié sous `/architecture-informatique-respon
 
 GitHub propose la citation dans le menu « Cite this repository », à partir de [`CITATION.cff`](CITATION.cff). En texte :
 
-> Institut du Numérique Responsable, Groupe de Travail AIR. *BP-AIR : bonnes pratiques pour des architectures informatiques responsables*, version 1.1.0, 2026. <https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/>
+> Institut du Numérique Responsable, Groupe de Travail AIR. *Architecture Informatique Responsable : guide et fiches de bonnes pratiques*, version 1.1.0, 2026. <https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/>
 
 La page [Contributeurs](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/contributeurs/) nomme les personnes qui ont écrit et relu ces contenus.
 
