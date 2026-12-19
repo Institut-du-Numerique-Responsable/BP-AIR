@@ -1,4 +1,9 @@
-# BP AIR : Fiches de bonnes pratiques pour les Architecture Informatique Responsable
+# BP-AIR : fiches de bonnes pratiques pour des architectures informatiques responsables
+
+[![Site en ligne](https://img.shields.io/badge/site-en%20ligne-2b3a4a)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
+[![Release](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/BP-AIR?label=version)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/releases)
+[![Licence CC BY-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--SA%204.0-lightgrey)](LICENSE)
+[![Déploiement](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml/badge.svg)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml)
 
 Espace de travail collaboratif du **Groupe de Travail AIR** (Institut du Numérique Responsable — INR / ISIT) pour **co-écrire** les fiches de bonnes pratiques et les **publier automatiquement** sous forme de site web.
 
