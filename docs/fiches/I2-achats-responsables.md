@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [G4, I1, V1]
 ---
 
@@ -29,7 +29,7 @@ Encadrer l'acquisition de produits et services numériques pour réduire l'empre
 
 1. Poser les **3 piliers** : réduction à la source · critères Green IT (réparabilité, TCO/EPEAT) · responsabilité sociale (droits humains, ESAT).
 2. Intégrer le **Clausier NR de l'INR** dans les appels d'offres (sélection : questionnaires ; exécution : clauses CCTP/CCAP), segmenté par type d'achat (matériel, logiciel/SaaS, hébergement/cloud, prestations).
-3. Exiger la conformité au **RGESN** pour tout nouveau service.
+3. Exiger la conformité au **RGESN** pour tout nouveau service : le référentiel est volontaire, c'est votre cahier des charges qui le rend contractuel.
 4. S'appuyer sur le **dispositif RFAR** (charte + label d'État adossé à l'ISO 20400).
 
 ## Indicateurs et objectifs

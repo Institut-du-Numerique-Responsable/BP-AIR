@@ -60,8 +60,10 @@ d'Information dans son ensemble.**
 
 Trois évolutions ont suivi les premiers travaux du GT.
 
-**La réglementation fixe des dates.** AI Act, CSRD, loi REEN, RGESN, European
-Accessibility Act : les obligations sont datées et opposables. Une direction arbitre
+**La réglementation fixe des dates.** AI Act, CSRD, loi REEN, European
+Accessibility Act : les obligations sont datées et opposables. Le RGESN reste
+d'application volontaire, mais l'incitation est forte et il devrait devenir
+réglementaire. Une direction arbitre
 et budgète un chantier daté là où elle reporte une bonne intention
 ([D1](fiches/D1-conformite.md)).
 
