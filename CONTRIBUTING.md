@@ -45,6 +45,7 @@ contributeurs: [Prénom Nom]  # personnes qui rédigent
 reviewers: []                # personnes qui relisent
 version: 0.1
 maj: 2026-12-19              # date de la dernière modification
+nouveaute: 2027              # facultatif : affiche l'étiquette « Nouveauté 2027 »
 fiches_liees: [C2, M1, D1]
 ---
 ```
@@ -54,6 +55,7 @@ fiches_liees: [C2, M1, D1]
 - **`statut`** affiche un bandeau sur le site : « Brouillon » pour `brouillon`, « En relecture » pour `en-revue`, aucun bandeau pour `validé`.
 - **`contributeurs`** : ajoutez votre nom dès que vous travaillez sur une fiche. Les autres membres voient ainsi qui s'en occupe.
 - **`maj`** : mettez la date du jour à chaque modification du contenu.
+- **`nouveaute`** : facultatif. Indiquez l'année d'arrivée d'une fiche pour afficher l'étiquette « Nouveauté » en tête de page. Retirez le champ l'année suivante.
 
 Passez `statut` à `en-revue` quand la fiche est prête, puis à `validé` quand le GT l'a approuvée. Avant de la valider, supprimez la section « Notes de coédition » en bas de fiche.
 

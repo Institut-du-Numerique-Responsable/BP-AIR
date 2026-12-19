@@ -72,6 +72,22 @@
   background: var(--md-code-bg-color);
 }
 
+/* Étiquette « Nouveauté <année> » (frontmatter `nouveaute`, voir overrides/main.html) */
+.air-nouveaute {
+  margin: 0 0 0.6rem;
+}
+.air-etiquette {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border-radius: 1rem;
+  background: #007c98;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
 /* Palette gris bleuté, commune au site et aux schémas (primary/accent: custom) */
 :root {
   --md-primary-fg-color: #2b3a4a;
