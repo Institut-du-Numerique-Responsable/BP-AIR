@@ -26,9 +26,10 @@ authors:
   - alias: "onyrakotoarivelo"
     name: "onyrakotoarivelo"
 repository-code: "https://github.com/Institut-du-Numerique-Responsable/BP-AIR"
-url: "https://institutnr.org"
+url: "https://institut-du-numerique-responsable.github.io/BP-AIR/"
 license: CC-BY-SA-4.0
-date-released: 2026-06-04
+version: "1.1.0"
+date-released: 2026-12-19
 keywords:
   - "architecture"
   - "architecture-patterns"
