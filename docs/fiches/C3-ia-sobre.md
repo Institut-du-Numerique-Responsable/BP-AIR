@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: []
 reviewers: []
 version: 0.1
-maj: 2026-08-27
+maj: 2026-12-19
 fiches_liees: [C1, C2, I1, D1]
 ---
 
@@ -145,7 +145,7 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
 | Planification | 🟢 **Carbon Aware SDK** (GSF) | Décaler entraînements et lots vers les heures bas-carbone | <https://github.com/Green-Software-Foundation/carbon-aware-sdk> |
 | Matériel | 🟢 **DataVizta** (Boavizta) | Empreinte de fabrication des serveurs et des cartes GPU | <https://dataviz.boavizta.org/> |
 | Code | 🟢 **Green Claude** (INR) | Pratiques de sobriété IA et audit d'éco-conception dans l'IDE | [Présentation](https://institut-du-numerique-responsable.github.io/green-claude/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-claude) |
-| Code | 🟢 **Skill NR** (INR) | Règles d'éco-conception pour 11 assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/skill-nr/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/skill-nr) |
+| Code | 🟢 **Green Skill** (INR) | Règles d'éco-conception pour 11 assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/green-skill/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-skill) |
 | Gouvernance | **Charte IA Responsable** (INR) | Cadre d'engagement pour une IA éthique et éco-responsable | <https://charter.isit-europe.org/charte-ia/?lang=fr_FR> |
 | Formation | 🟢 **MOOC IA Responsable** (Académie NR) | Acculturation des équipes | <https://www.academie-nr.org/mooc-ia/fr/index.html> |
 

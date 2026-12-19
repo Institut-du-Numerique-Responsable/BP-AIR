@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-06-04
+maj: 2026-12-19
 fiches_liees: [C2, M1, D1]
 ---
 
@@ -37,7 +37,7 @@ De nombreuses fonctionnalités sont peu ou jamais utilisées. Plutôt que de rep
 ## Indicateurs et objectifs
 
 - **KPI** : score EcoIndex / poids moyen des pages ; taux d'applications conformes RGAA (niveau AA) ; taux d'usage réel des fonctionnalités (3U).
-- ***OKR*** : 75 % de conformité RGAA AA sur les 3 sites principaux.
+- ***OKR*** : contrôles d'écoconception automatisés dans la chaîne d'intégration des 3 services principaux ; poids moyen des pages réduit par rapport à la mesure initiale, avec une cible fixée après le diagnostic ([M1](M1-diagnostic.md)). L'objectif de conformité RGAA figure en [C5](C5-accessibilite.md).
 
 ## Pièges à éviter
 
@@ -59,7 +59,7 @@ De nombreuses fonctionnalités sont peu ou jamais utilisées. Plutôt que de rep
 | 🟢 GR491 (INR) | Référentiel d'éco-conception | <https://gr491.isit-europe.org/> |
 | RGESN | Référentiel général d'éco-conception | <https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/> |
 | 🟢 Green Claude (INR) | Audit d'éco-conception et sobriété IA directement dans Claude Code | [Présentation](https://institut-du-numerique-responsable.github.io/green-claude/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-claude) |
-| 🟢 Skill NR (INR) | Règles RGESN/GR491/Opquast/RGAA pour 11 assistants IA de code (Copilot, Cursor, Continue, Gemini CLI…) | [Présentation](https://institut-du-numerique-responsable.github.io/skill-nr/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/skill-nr) |
+| 🟢 Green Skill (INR) | Règles RGESN/GR491/Opquast/RGAA pour 11 assistants IA de code (Copilot, Cursor, Continue, Gemini CLI…) | [Présentation](https://institut-du-numerique-responsable.github.io/green-skill/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-skill) |
 
 ## Fiches liées
 

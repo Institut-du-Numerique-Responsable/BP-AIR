@@ -4,7 +4,7 @@ titre: Titre de la fiche
 description: >-
   Une phrase qui résume la fiche (150-160 caractères). Sert de meta description,
   d'aperçu au partage et de résumé pour les assistants IA. Obligatoire.
-theme: Gouvernance & Stratégie   # | Mesure & Diagnostic | Conception sobre | Infrastructure & Matériel | Chaîne de valeur | Déploiement & Valorisation
+theme: Gouvernance et stratégie   # | Mesure et diagnostic | Conception sobre | Infrastructure et matériel | Chaîne de valeur | Déploiement et valorisation
 statut: brouillon                # brouillon | en-revue | validé
 proprietaire: INR/ISIT           # entité détentrice de la fiche
 contributeurs: []                # rédacteurs (ex. [Prénom Nom])
@@ -22,16 +22,16 @@ fiches_liees: []
 
 Une phrase : le résultat visé et pourquoi il compte.
 
-## Contexte & enjeu
+## Contexte et enjeux
 
-2 à 4 lignes. Le « pourquoi » chiffré (donnée clé, risque si rien fait). Renvoi au [guide unifié](docs/guide-unifie.md) §X.
+2 à 4 lignes. Le « pourquoi » chiffré (donnée clé, risque si rien fait). Renvoi au [guide](../guide-unifie.md), section concernée.
 
 ## Étapes de mise en œuvre
 
 1. …
 2. …
 
-## KPIs & OKR
+## Indicateurs et objectifs
 
 - **KPI** : …
 - ***OKR*** : …
@@ -40,7 +40,7 @@ Une phrase : le résultat visé et pourquoi il compte.
 
 - …
 
-## Outils & ressources
+## Outils et ressources
 
 | Outil / Ressource | Usage | Lien |
 |---|---|---|

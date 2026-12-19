@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-06-04
+maj: 2026-08-28
 fiches_liees: [G3, M1, I2, D1]
 ---
 

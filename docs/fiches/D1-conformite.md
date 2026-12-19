@@ -9,7 +9,7 @@ proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-06-04
+maj: 2026-12-19
 fiches_liees: [G4, C1, D2]
 ---
 
@@ -38,7 +38,7 @@ argument.
 | **CSRD** et normes **ESRS** | Après l'omnibus, seuils **cumulatifs** : plus de 1 000 salariés **et** plus de 450 M€ de CA | Vague 1 inchangée (rapport 2025 sur l'exercice 2024) ; **vague 2 : premier rapport en 2028** sur l'exercice 2027 ; ESRS révisés obligatoires pour les exercices ouverts en 2027 | Le SI devient fournisseur de données extra-financières auditables : traçabilité des consommations, périmètre Scope 3, fraîcheur des chiffres. Voir [M2](M2-pilotage-kpi.md) |
 | **Loi REEN** (2021-1485), art. 35 | Communes et EPCI de **plus de 50 000 habitants** | Programme de travail depuis le 1<sup>er</sup> janvier 2023 ; **stratégie numérique responsable depuis 2025** | Stratégie formalisée, publiée et pilotée, pas une intention |
 | **RGESN** (ARCEP / ARCOM), article 25 de la loi REEN | Services numériques de l'État et des collectivités de plus de 50 000 habitants | Applicable **depuis 2024** | **Déclaration d'écoconception à publier** sur le service. Grille d'audit exploitable telle quelle. Voir [C1](C1-eco-conception-services.md) |
-| **European Accessibility Act**, directive (UE) 2019/882 transposée par le décret 2023-931 | **Secteur privé** : entreprises de plus de 10 salariés et plus de 2 M€ de CA fournissant un service B2C couvert (e-commerce, banque, transport, télécoms, médias, livres numériques) | **Depuis le 28 juin 2025** | L'accessibilité passe d'exigence de qualité à obligation légale sanctionnée. Audit RGAA / WCAG des parcours concernés |
+| **European Accessibility Act**, directive (UE) 2019/882 transposée par le décret 2023-931 | **Secteur privé** : entreprises fournissant un service B2C couvert, dès 10 salariés **ou** plus de 2 M€ de CA ou de total de bilan (seules les microentreprises sous ces deux seuils sont exemptées) (e-commerce, banque, transport, télécoms, médias, livres numériques) | **Depuis le 28 juin 2025** | L'accessibilité passe d'exigence de qualité à obligation légale sanctionnée. Audit RGAA / WCAG des parcours concernés |
 | **RGAA** | Secteur public et organismes délégataires | En vigueur | Déclaration d'accessibilité, plan pluriannuel, audit |
 | **RGPD** | Toute organisation traitant des données personnelles | En vigueur | Durées de conservation et droit à l'effacement, le levier juridique des campagnes de purge de [C2](C2-cycle-vie-donnees.md) |
 
@@ -52,6 +52,10 @@ Ces sept textes réclament au fond les mêmes livrables : un **inventaire** (des
 équipements, des données, des systèmes d'IA), une **traçabilité** des mesures et des
 **preuves archivées**. Construisez-les une fois et servez-les à plusieurs
 réglementations, plutôt que d'ouvrir un chantier par texte.
+
+Trois autres textes touchent le SI et sont traités dans les fiches qu'ils concernent :
+le **Data Act** et **DORA** dans [V2](V2-souverainete.md), **NIS2** et **DORA** dans
+[I3](I3-resilience.md).
 
 ## Étapes de mise en œuvre
 
@@ -89,7 +93,7 @@ réglementations, plutôt que d'ouvrir un chantier par texte.
 | 🟢 GR491 (INR) | Référentiel d'éco-conception | <https://gr491.isit-europe.org/> |
 | RGESN | Contrôle de conformité | <https://ecoresponsable.numerique.gouv.fr/publications/referentiel-general-ecoconception/> |
 | Charte IA Responsable (INR) | Cadre d'engagement IA éthique et éco-responsable, en appui de l'AI Act | <https://charter.isit-europe.org/charte-ia/?lang=fr_FR> |
-| 🟢 Skill NR (INR) | Contrôle d'éco-conception outillé côté assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/skill-nr/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/skill-nr) |
+| 🟢 Green Skill (INR) | Contrôle d'éco-conception outillé côté assistants IA de code | [Présentation](https://institut-du-numerique-responsable.github.io/green-skill/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-skill) |
 | 🟢 Skill Accessibilité (INR) | Génération de la déclaration d'accessibilité RGAA au modèle officiel, preuve exigible | [Présentation](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | 🟢 Green Claude (INR) | Audit RGESN/GR491 automatisé dans l'IDE : le contrôle de conformité au plus près du code | [Présentation](https://institut-du-numerique-responsable.github.io/green-claude/) · [dépôt](https://github.com/Institut-du-Numerique-Responsable/green-claude) |
 
