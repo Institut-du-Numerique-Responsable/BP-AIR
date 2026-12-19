@@ -6,6 +6,7 @@ Vous écrivez du Markdown, et le site se construit seul : vous n'avez ni outil �
 - [Créer une fiche](#créer-une-fiche)
 - [Remplir l'entête d'une fiche](#remplir-lentête-dune-fiche)
 - [Règles d'écriture](#règles-décriture)
+- [Encarts « À retenir » et « Point de vigilance »](#encarts-à-retenir-et-point-de-vigilance)
 - [Ajouter une image ou un schéma](#ajouter-une-image-ou-un-schéma)
 - [Relecture et fusion](#relecture-et-fusion)
 - [Travailler en local avec Git](#travailler-en-local-avec-git)
@@ -66,6 +67,23 @@ Passez `statut` à `en-revue` quand la fiche est prête, puis à `validé` quand
 - Reliez les fiches entre elles par des liens relatifs : `[C2](C2-cycle-vie-donnees.md)`.
 - Marquez d'une pastille 🟢 les outils open source, et laissez les autres sans pastille.
 - Le dépôt est public : n'y mettez ni secret, ni jeton, ni donnée interne d'une entreprise.
+
+## Encarts « À retenir » et « Point de vigilance »
+
+Chaque fiche porte deux encarts, que le lecteur pressé lit en premier :
+
+- **À retenir**, après l'objectif : l'idée à garder si on ne lit que cet encart.
+- **Point de vigilance**, avant les étapes : l'erreur fréquente, la limite d'un chiffre ou la règle à vérifier.
+
+```markdown
+!!! tip "À retenir"
+    Une ou deux phrases, indentées de quatre espaces.
+
+!!! warning "Point de vigilance"
+    Une ou deux phrases, indentées de quatre espaces.
+```
+
+Gardez-les courts, et n'y mettez aucun chiffre absent du reste de la fiche.
 
 ## Ajouter une image ou un schéma
 

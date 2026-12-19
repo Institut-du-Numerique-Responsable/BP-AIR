@@ -21,6 +21,11 @@ fiches_liees: [G1, G2, G4, M1]
 
 Transformer les constats issus du diagnostic et les attentes des parties prenantes en un nombre limité d'objectifs mesurables, argumentés et cohérents avec la stratégie de l'organisation.
 
+!!! tip "À retenir"
+    Retenez peu d'objectifs, et donnez à chacun un périmètre, une échéance et une
+    valeur de départ. Sans ces trois éléments, vous ne pourrez ni décider ni
+    mesurer.
+
 ## Contexte et enjeux
 
 Une ambition telle que « rendre le numérique plus responsable » ne permet ni de décider ni de mesurer les progrès. L'organisation doit partir de sa situation initiale, choisir ses priorités et expliquer ses arbitrages.
@@ -44,6 +49,11 @@ L'alignement avec la stratégie RSE et les Objectifs de développement durable (
 | **Action** | Que faut-il mettre en œuvre ? | Réparer les équipements, organiser leur réemploi interne et adapter les contrats de maintenance. |
 
 G3 sert à choisir les cibles et à formuler les objectifs. G4 transforme ensuite ces objectifs en actions budgétées et planifiées.
+
+!!! warning "Point de vigilance"
+    Ne reprenez pas une valeur sectorielle sans connaître votre situation initiale.
+    Ne rattachez pas un objectif à un ODD après coup : démontrez sa contribution à
+    une cible précise.
 
 ## Étapes de mise en œuvre
 

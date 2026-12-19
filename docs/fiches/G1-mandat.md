@@ -21,11 +21,21 @@ fiches_liees: [G2, G3, G4]
 
 Obtenir de la direction un mandat écrit : un sponsor, un référent, du temps et un premier budget. Sans ce mandat, le numérique responsable reste une bonne intention que le premier arbitrage de coût ou de délai écarte.
 
+!!! tip "À retenir"
+    Sans mandat écrit, la démarche s'arrête au premier arbitrage de coût ou de
+    délai. Demandez d'abord le seul budget du diagnostic : un premier engagement
+    modeste s'obtient plus vite qu'un programme complet.
+
 ## Contexte et enjeux
 
 Le numérique responsable se gouverne à plusieurs. Le terrain exprime une attente, la direction apporte le soutien, et l'un ne tient pas sans l'autre. Les exigences non fonctionnelles (performance énergétique, accessibilité, durabilité) perdent chaque arbitrage tant que personne n'a reçu la mission de les défendre. Voir le [guide](../guide-unifie.md#22-pilier-1-gouvernance-et-alignement-strategique).
 
 La direction se pose trois questions : que gagne l'organisation, que risque-t-elle à ne rien faire, et combien coûte le démarrage. Votre dossier y répond avec les chiffres de votre organisation. Si vous n'en avez pas encore, demandez le budget du diagnostic ([M1](M1-diagnostic.md)) et rien de plus : un premier engagement modeste s'obtient plus vite qu'un programme complet.
+
+!!! warning "Point de vigilance"
+    Ne promettez aucun gain chiffré avant le diagnostic ([M1](M1-diagnostic.md)). La
+    direction vous le réclamera. Présentez un gain que vous ne savez pas chiffrer
+    comme une question à trancher.
 
 ## Étapes de mise en œuvre
 

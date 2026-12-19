@@ -21,11 +21,21 @@ fiches_liees: [G4, I1, V1]
 
 Encadrer l'acquisition de produits et services numériques pour réduire l'empreinte tout en garantissant performance économique et technique.
 
+!!! tip "À retenir"
+    L'achat fixe pour des années la durée de vie du matériel. Vérifiez dans l'ordre
+    : prolonger, réparer, réaffecter, acheter du reconditionné, puis acheter du
+    neuf.
+
 ## Contexte et enjeux
 
 **La fabrication des équipements pèse 60 % de l'empreinte carbone du numérique en France** ([ADEME-Arcep, mise à jour de janvier 2025, p. 3](https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf)) : acheter du neuf « performant » sans avoir évalué le réemploi est un contresens. Sans les Achats, aucune politique matérielle ne tient. Voir le [guide](../guide-unifie.md#25-pilier-4-cycle-de-vie-du-materiel-et-economie-circulaire).
 
 L'achat fixe pour des années la durée de vie du matériel, la dépendance à un fournisseur et les données dont vous disposerez pour mesurer. Une exigence absente du cahier des charges ne se rattrape pas en cours de contrat.
+
+!!! warning "Point de vigilance"
+    Une exigence absente du cahier des charges ne se rattrape pas en cours de
+    contrat. Le RGESN est volontaire : seul votre cahier des charges le rend
+    contractuel. Une clause sans notation ni suivi reste décorative.
 
 ## Étapes de mise en œuvre
 

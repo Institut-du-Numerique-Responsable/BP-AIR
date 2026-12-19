@@ -21,11 +21,20 @@ fiches_liees: [M1, D2]
 
 Suivre la démarche dans la durée : quelques indicateurs par couche, un tableau de bord tenu à jour, et une revue régulière qui débouche sur des décisions.
 
+!!! tip "À retenir"
+    Une dizaine d'indicateurs suffit au tableau de bord de la direction. Chacun a un
+    responsable, une cible et une décision qui en dépend.
+
 ## Contexte et enjeux
 
 Le diagnostic ([M1](M1-diagnostic.md)) donne le point de départ, le pilotage montre l'évolution. Un indicateur sert quand il a un responsable, une cible et une décision qui en dépend. Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
 
 Le guide propose deux grilles. L'**équation de Kaya** appliquée au SI décompose le CO₂ en quatre leviers : intensité carbone de l'énergie, efficience énergétique du calcul, efficacité du SI et sobriété des services. La **matrice des KPI** croise les couches d'architecture avec les axes du numérique responsable et le triptyque People / Planet / Profit. La première montre où agir. La seconde vous évite de ne suivre que le carbone.
+
+!!! warning "Point de vigilance"
+    L'équation de Kaya part de l'énergie consommée : elle ne compte pas la
+    fabrication du matériel. Suivez à part la durée de vie des équipements. Ne fixez
+    aucune cible avant de connaître la valeur de départ.
 
 ## Étapes de mise en œuvre
 

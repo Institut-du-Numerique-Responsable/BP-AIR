@@ -53,6 +53,12 @@ que toute optimisation de code, ce qui déplace le sujet du développeur vers l'
 décide chez vos fournisseurs, donc votre chaîne de valeur devient un terrain
 d'architecture ([V1](fiches/V1-maturite-parties-prenantes.md)).
 
+!!! warning "Point de vigilance"
+    Ces deux chiffres sont des moyennes : la France entière pour le premier, toutes
+    les entreprises déclarantes pour le second. La part de la fabrication passe de
+    78 % à 60 % selon que l'étude compte ou non les centres de données situés à
+    l'étranger. Mesurez vos propres parts en [M1](fiches/M1-diagnostic.md).
+
 ### Le périmètre a changé d'échelle
 
 Les premières démarches de numérique responsable se concentraient souvent sur la
@@ -195,6 +201,12 @@ type d'équipement et l'intensité carbone de l'électricité consommée. Le seu
 2. **Critères environnementaux (Green IT)** — durables, réparables (Indice de Réparabilité, TCO / EPEAT).
 3. **Responsabilité sociale** — droits humains dans la chaîne, inclusion (ESAT).
 
+!!! tip "À retenir"
+    Prolonger la durée de vie d'un équipement est le premier levier : sa fabrication
+    pèse plus que son utilisation. Avant d'acheter, vérifiez dans l'ordre :
+    prolonger, réparer, réaffecter, reconditionné
+    ([I2](fiches/I2-achats-responsables.md)).
+
 En aval, gestion des **DEEE** et **économie circulaire locale** au-delà de la simple conformité.
 
 <figure markdown>
@@ -235,6 +247,12 @@ L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux 
 **Le Product Owner agit sur la sobriété.** En priorisant le backlog, il décide combien de services sont nécessaires pour délivrer la valeur attendue. Avant d'ajouter une fonctionnalité, il applique la règle des 3U, puis cherche si la même valeur est possible avec l'existant ([C1](fiches/C1-eco-conception-services.md)).
 
 **L'équipe technique agit sur l'efficacité.** Délivrer plus de services avec la même unité de calcul amortit mieux le matériel. Le CO₂ total ne baisse toutefois que si les services ajoutés n'absorbent pas le gain. La formule part de l'énergie consommée : la fabrication du matériel se compte à part ([M1](fiches/M1-diagnostic.md)).
+
+!!! warning "Point de vigilance"
+    L'équation de Kaya part de l'énergie consommée. Elle ne compte pas la
+    fabrication du matériel, qui pèse pourtant 60 % de l'empreinte carbone du
+    numérique en France. Suivez à part la durée de vie des équipements
+    ([M2](fiches/M2-pilotage-kpi.md)).
 
 Un bon **KPI NR** croise quatre dimensions : les **5 axes du NR**, le **cycle de vie**, le **découpage en couches**, le triptyque **People / Planet / Profit**.
 
@@ -352,6 +370,10 @@ demande un arbitrage transverse.
 
 Les vingt fiches ne se traitent pas de front. Trois séquences possibles selon
 votre point de départ.
+
+!!! tip "À retenir"
+    Sans mandat, commencez par [G1](fiches/G1-mandat.md). Un diagnostic sans
+    commanditaire produit des chiffres que personne ne reprend.
 
 **Sans mandat.** G1, puis G3 et G2. Obtenir l'arbitrage avant d'engager la mesure,
 faute de quoi le diagnostic produit des chiffres que personne ne reprend.

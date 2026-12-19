@@ -23,9 +23,15 @@ fiches_liees: []
 
 Une phrase : le résultat visé et pourquoi il compte.
 
+!!! tip "À retenir"
+    Une ou deux phrases : l'idée que le lecteur doit garder s'il ne lit que cet encart.
+
 ## Contexte et enjeux
 
 2 à 4 lignes. Le « pourquoi » chiffré (donnée clé, risque si rien fait). Renvoi au [guide](../guide-unifie.md), section concernée.
+
+!!! warning "Point de vigilance"
+    Une ou deux phrases : l'erreur fréquente, la limite d'un chiffre ou la règle à vérifier.
 
 ## Étapes de mise en œuvre
 

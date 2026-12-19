@@ -23,6 +23,10 @@ Traiter un service d'IA comme les autres charges du SI : **utile, dimensionné,
 mesuré**. Mesurer son empreinte dès sa conception et utiliser le même inventaire
 pour répondre aux obligations du règlement européen sur l'intelligence artificielle.
 
+!!! tip "À retenir"
+    Traitez un service d'IA comme toute charge du SI : utile, dimensionné, mesuré.
+    Choisissez le plus petit modèle qui atteint la qualité attendue.
+
 ## Contexte et enjeux
 
 Les projets d'IA générative s'écartent souvent de trois principes appliqués au
@@ -52,6 +56,12 @@ d'outils d'IA par les collaborateurs**, parfois appelé *shadow AI*. Ces usages
 cumulent une empreinte difficile à mesurer et un risque de fuite de données.
 
 Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
+
+!!! warning "Point de vigilance"
+    Le coût facturé ne mesure pas l'empreinte : un forfait masque l'usage réel. La
+    répartition entre inférence et entraînement citée ici vient du seul Google. Les
+    échéances de l'AI Act ont bougé en 2026 : vérifiez-les en
+    [D1](D1-conformite.md).
 
 ## Étapes de mise en œuvre
 

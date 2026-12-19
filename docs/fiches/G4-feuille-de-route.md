@@ -21,11 +21,21 @@ fiches_liees: [G3, M1, I2, D1]
 
 Transformer le diagnostic et les objectifs en un plan d'action budgété, daté et attribué, puis obtenir la décision qui l'inscrit au budget et au schéma directeur.
 
+!!! tip "À retenir"
+    Une direction finance un plan qui donne, pour chaque action, un gain, un coût,
+    un pilote et une date. Gardez des objectifs stables sur trois ans et révisez les
+    actions chaque année.
+
 ## Contexte et enjeux
 
 La feuille de route relie le diagnostic ([M1](M1-diagnostic.md)) et les objectifs ([G3](G3-objectifs-odd.md)) à la mise en œuvre. Un comité de direction rejette un plan qui aligne des chantiers techniques sans dire ce que l'organisation y gagne. Il finance un plan qui présente, pour chaque action, un gain, un coût, un responsable et une date. Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).
 
 Deux écueils se répondent. Un plan détaillé à trois ans devient faux en six mois. Un plan sans engagement au-delà de l'année interdit les chantiers de fond, comme un décommissionnement ou une migration. Une feuille de route tient quand elle fixe des objectifs stables sur plusieurs années et révise ses actions chaque année.
+
+!!! warning "Point de vigilance"
+    Une action sans pilote ou sans valeur de départ ne se suit pas. Vérifiez aussi
+    la charge des équipes : un plan qui s'ajoute aux projets en cours ne démarre
+    pas.
 
 ## Étapes de mise en œuvre
 

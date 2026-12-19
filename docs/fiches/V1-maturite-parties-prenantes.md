@@ -23,11 +23,21 @@ fiches_liees: [G2, I2, D2]
 
 *Cette fiche s'appuie sur le Guide Maturité INR/ISIT : 47 questions ouvertes, réparties en 10 familles.*
 
+!!! tip "À retenir"
+    Évaluez la maturité d'un fournisseur, c'est-à-dire son intention et sa méthode,
+    par des questions ouvertes. Notez à deux fonctions, puis restituez le résultat
+    au fournisseur.
+
 ## Contexte et enjeux
 
 La maturité et la performance diffèrent. Un fournisseur performant affiche un bon résultat, parfois par chance. Un fournisseur mature a une intention et une méthode : il sait pourquoi il obtient ce résultat et comment le reproduire. Les questions fermées appellent des réponses de façade, alors que les questions ouvertes montrent la méthode. Voir le [guide](../guide-unifie.md#22-pilier-1-gouvernance-et-alignement-strategique).
 
 L'évaluation sert aussi le fournisseur. Restituée en face-à-face, elle lui montre un point fort à garder et un progrès à engager, et elle ouvre une discussion que le contrat seul ne permet pas.
+
+!!! warning "Point de vigilance"
+    La part de 75 % pour le Scope 3 est une moyenne tous secteurs : la vôtre se
+    mesure en [M1](M1-diagnostic.md). Ne confondez pas la RFI, informative, et
+    l'appel d'offres, contractuel.
 
 ## Étapes de mise en œuvre
 

@@ -21,9 +21,17 @@ fiches_liees: [I2, C2, M1]
 
 Réduire le gaspillage matériel : **25 à 30 % des serveurs** d'entreprise tournent sans usage depuis au moins six mois ([Koomey et Taylor, Anthesis, 2017, p. iii](https://info.anthesisgroup.com/hubfs/Website%20PDFs/Comatose-Servers-Redux.pdf)), et un serveur presque inactif consomme encore environ **la moitié de sa puissance maximale** ([Barroso et Hölzle, *IEEE Computer*, décembre 2007, p. 35](https://research.google/pubs/the-case-for-energy-proportional-computing/)). Ces mesures sont anciennes : refaites-les sur votre parc.
 
+!!! tip "À retenir"
+    Mesurez l'usage réel avant d'ajouter des ressources. Éteindre les serveurs et
+    les environnements sans usage rapporte plus que d'optimiser ceux qui tournent.
+
 ## Contexte et enjeux
 
 La consolidation réduit le nombre de machines allumées, et son gain se mesure sur votre parc, avant et après. Le stockage virtuel « indolore » ne l'est pas : multiplier les environnements a un coût réel. Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
+
+!!! warning "Point de vigilance"
+    Les deux ordres de grandeur cités datent de 2007 et de 2017. Refaites la mesure
+    sur votre parc avant de fixer un objectif de consolidation.
 
 ## Étapes de mise en œuvre
 

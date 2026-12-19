@@ -21,6 +21,11 @@ fiches_liees: [G4, C1, D2]
 
 Déployer concrètement les chantiers tout en garantissant le respect des standards NR : l'architecte passe de concepteur à coach et contrôleur.
 
+!!! tip "À retenir"
+    Les dix textes demandent les mêmes livrables : un inventaire, une traçabilité et
+    des preuves archivées. Construisez-les une fois et servez-les à plusieurs
+    réglementations.
+
 ## Contexte et enjeux
 
 La conformité se vérifie, elle ne se décrète pas. Des standards définis sans outillage de contrôle restent lettre morte ; un contrôle vécu comme friction est rejeté. Voir le [guide](../guide-unifie.md#23-pilier-2-urbanisation-et-architecture-en-couches).

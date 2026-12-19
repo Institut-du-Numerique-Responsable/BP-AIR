@@ -23,6 +23,11 @@ Définir un niveau de résilience adapté à la criticité de chaque service. R�
 points de défaillance techniques, humains et fournisseurs, puis vérifier que les
 dispositifs de continuité et de reprise fonctionnent avec les moyens prévus.
 
+!!! tip "À retenir"
+    Fixez le niveau de résilience service par service, selon sa criticité. Chaque
+    redondance consomme du matériel et de l'énergie : comparez le risque couvert à
+    ce coût.
+
 ## Contexte et enjeux
 
 La résilience permet à un service de continuer à fonctionner, éventuellement en
@@ -43,6 +48,11 @@ L'analyse doit couvrir ces fragilités et les hypothèses d'approvisionnement en
 matériel ou en capacité cloud.
 
 Voir le [guide](../guide-unifie.md#29-le-retour-de-la-contrainte-physique).
+
+!!! warning "Point de vigilance"
+    Une bascule réussie ne prouve pas la reprise : testez aussi la restauration des
+    données et le retour à la normale. Encadrez tout exercice en production par un
+    périmètre, des critères d'arrêt et un retour arrière.
 
 ## Étapes de mise en œuvre
 

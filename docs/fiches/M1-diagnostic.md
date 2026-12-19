@@ -21,6 +21,11 @@ fiches_liees: [G3, G4, M2]
 
 Établir la situation de référence du SI : son empreinte environnementale, ses effets sociaux et le niveau de maturité de l'organisation. Chaque progrès se mesure ensuite par rapport à elle.
 
+!!! tip "À retenir"
+    Un premier résultat rapide, avec ses hypothèses écrites, vaut mieux qu'un
+    inventaire parfait livré dans un an. Regardez au-delà du carbone : ressources,
+    accessibilité, usage réel.
+
 ## Contexte et enjeux
 
 Le diagnostic conditionne la suite. Sans base de référence, vous ne pouvez ni prioriser les objectifs ([G3](G3-objectifs-odd.md)), ni construire la feuille de route ([G4](G4-feuille-de-route.md)), ni prouver un progrès ([M2](M2-pilotage-kpi.md)). Voir le [guide](../guide-unifie.md#27-pilier-6-mesure-et-pilotage-lequation-de-kaya-appliquee-au-si).
@@ -28,6 +33,11 @@ Le diagnostic conditionne la suite. Sans base de référence, vous ne pouvez ni 
 Le carbone ne suffit pas. La fabrication du matériel consomme des métaux et de l'eau que le bilan de gaz à effet de serre ne montre pas. Un service inaccessible exclut des utilisateurs, quelle que soit son empreinte. Un diagnostic utile regarde donc plusieurs critères environnementaux, l'accessibilité et l'usage réel des services.
 
 Un premier diagnostic repose sur des données incomplètes. Un résultat rapide, avec ses hypothèses écrites, vaut mieux qu'un inventaire parfait livré dans un an. Vous affinez à chaque exercice.
+
+!!! warning "Point de vigilance"
+    Marquez chaque valeur estimée comme telle, et gardez le même périmètre d'une
+    année à l'autre. Si le périmètre change, recalculez la référence avant de
+    comparer.
 
 ## Étapes de mise en œuvre
 

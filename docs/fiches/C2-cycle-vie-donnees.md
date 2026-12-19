@@ -21,11 +21,20 @@ fiches_liees: [C1, I1, M1]
 
 Réduire les volumes stockés en repérant les données redondantes, obsolètes, inutilisées ou dépourvues de contexte, puis empêcher qu'elles reviennent.
 
+!!! tip "À retenir"
+    Nettoyer une fois ne suffit pas. Appliquez une durée de conservation dès la
+    création de la donnée, sinon les volumes remontent au projet suivant.
+
 ## Contexte et enjeux
 
 Les organisations accumulent des données sans définir leur durée de conservation, leur valeur ni leur responsable. Ces données inutilisées, ainsi que les données redondantes, obsolètes ou triviales (ROT), mobilisent des infrastructures et de l'énergie. Chaque donnée gardée existe en plusieurs exemplaires : réplication, sauvegardes, environnements de test. Elles peuvent aussi fausser les décisions. Voir le [guide](../guide-unifie.md#24-pilier-3-cycle-de-vie-architecture-services-donnees), qui cite un ordre de grandeur d'éditeur : mesurez votre propre part.
 
 Une donnée sans valeur aujourd'hui peut en créer demain : supprimez-la avec discernement. Le nettoyage ponctuel ne suffit pas non plus. Sans règle de conservation appliquée dès la création, les volumes remontent au projet suivant.
+
+!!! warning "Point de vigilance"
+    Faites valider chaque suppression par le responsable de la donnée, et archivez
+    en cas de doute. Les parts de *dark data* citées dans le guide viennent d'une
+    étude d'éditeur : mesurez les vôtres.
 
 ## Étapes de mise en œuvre
 

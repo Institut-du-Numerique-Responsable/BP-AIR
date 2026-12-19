@@ -21,11 +21,21 @@ fiches_liees: [C2, M1, D1]
 
 Intégrer la sobriété dès le cadrage d'un service, la vérifier à chaque livraison et la maintenir pendant toute sa vie.
 
+!!! tip "À retenir"
+    Le premier gain vient des fonctionnalités que vous décidez de ne pas développer.
+    Fixez ensuite un budget environnemental au cadrage, et vérifiez-le à chaque
+    livraison.
+
 ## Contexte et enjeux
 
 De nombreuses fonctionnalités sont peu ou jamais utilisées. Plutôt que de reprendre un pourcentage générique, mesurez leur usage réel. Le premier gain vient des fonctionnalités que vous décidez de ne pas développer. Intégrée dès le cadrage, l'écoconception réduit ensuite le poids des pages, le nombre de requêtes et la dette technique. Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco-conception).
 
 L'interface ne représente qu'une partie du service. Les traitements côté serveur, les requêtes et le stockage pèsent aussi, et un audit limité à la page les ignore. Deux référentiels fournissent les critères : le **RGESN**, d'application volontaire ([D1](D1-conformite.md)), et le **GR491** de l'INR.
+
+!!! warning "Point de vigilance"
+    Un audit limité à la page ignore les traitements côté serveur, les requêtes et
+    le stockage. Le RGESN reste d'application volontaire ([D1](D1-conformite.md)) :
+    ne le présentez pas comme une obligation légale.
 
 ## Étapes de mise en œuvre
 
