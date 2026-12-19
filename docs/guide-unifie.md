@@ -115,7 +115,7 @@ Les organisations évoluent dans un monde dit **VUCA** — *Volatile, Uncertain,
 Les directions des systèmes d'information doivent désormais justifier leurs investissements et mieux maîtriser leurs ressources. La sobriété répond à cette contrainte. L'**urbanisation du SI** aide à rationaliser l'existant et à faire mieux avec moins.
 
 <figure markdown>
-  ![VUCA : un monde volatile, incertain, complexe et ambigu](assets/img/vuca.svg)
+  ![VUCA et ses réponses : volatile, vision ; incertain, compréhension ; complexe, clarté ; ambigu, agilité](assets/img/vuca.svg)
   <figcaption>VUCA : un monde devenu volatile, incertain, complexe et ambigu.</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ Toutes les organisations partagent un besoin structurel : **bien gérer des ress
 **Un principe fondateur : on ne gouverne bien qu'à plusieurs.** Le NR exige une attente « ascendante » (terrain) et un soutien « descendant » (direction). Sans mandat clair, les exigences non-fonctionnelles (performance énergétique, accessibilité, durabilité) sont perçues comme des *nice-to-have* et sacrifiées.
 
 <figure markdown>
-  ![L'alignement stratégique : de la stratégie métier aux ressources logiques et physiques](assets/img/alignement-strategique.webp)
+  ![L'alignement stratégique descend de la stratégie métier aux ressources logiques et physiques, tandis que les attentes du terrain remontent](assets/img/alignement-strategique.svg)
   <figcaption>L'alignement stratégique : la stratégie métier irrigue les ressources logiques puis physiques du SI.</figcaption>
 </figure>
 
@@ -153,7 +153,7 @@ L'urbanisation organise et **rationalise** le SI. Si deux outils font la même c
 > **Rendre explicite ce que le modèle oublie.** Chaque couche génère des impacts sur deux dimensions invisibles : les **ressources environnementales** (énergie, eau, matières) et les **impacts sociaux/sociétaux**. Le GT AIR recommande d'ajouter une « couche ressources » au modèle.
 
 <figure markdown>
-  ![Triptyque des ressources à disposition de l'organisation](assets/img/ressourcesi.svg)
+  ![Ressources financières, humaines et matérielles au service des objectifs de l'organisation, dans les limites de l'énergie, de l'eau et des matières](assets/img/ressourcesi.svg)
   <figcaption>Triptyque des ressources à disposition de l'organisation : financières, humaines et matérielles.</figcaption>
 </figure>
 
@@ -164,7 +164,7 @@ Comprendre les cycles de vie, c'est savoir **où se cachent les impacts** et don
 **Cycle de vie d'un service numérique.** Tout service naît d'une **demande**, qui doit répondre à un **besoin** (pas une envie), créer de la **valeur mesurable**, servir la stratégie, et **ne pas déjà exister**. À l'usage : appliquer la **règle des 3U** — un service est-il **U**tile ? **U**tilisé ? **U**tilisable ?
 
 <figure markdown>
-  ![Le cycle de vie du SI piloté par la gouvernance](assets/img/cycle-de-vie.webp)
+  ![Le cycle de vie du SI piloté par la gouvernance, avec deux contrôles : la réalité du besoin avant de commencer, puis la règle des 3U à l'usage](assets/img/cycle-de-vie.svg)
   <figcaption>Le cycle de vie du SI piloté par la gouvernance : Design (vision, processus, architecture), Build (achats, construction), Run (usage), jusqu'à la fin de vie.</figcaption>
 </figure>
 
@@ -190,7 +190,7 @@ selon le type d'équipement et l'intensité carbone du réseau électrique d'usa
 En aval, gestion des **DEEE** et **économie circulaire locale** au-delà de la simple conformité.
 
 <figure markdown>
-  ![Les couches du SI croisées avec le cycle de vie et la couche ressources](assets/img/couches-cycle-vie-ressources.webp)
+  ![Les couches du SI croisées avec le cycle de vie et la couche ressources](assets/img/couches-cycle-vie-ressources.svg)
   <figcaption>Les couches (Entreprise → Hardware) croisées avec le cycle de vie (fabrication, utilisation, fin de vie) et la « couche ressources » (eau, énergie, matériaux, CO₂).</figcaption>
 </figure>
 
@@ -215,17 +215,21 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
 
 > *« On ne pilote que ce que l'on mesure. »*
 
-L'**équation de Kaya** (1993) transposée au SI relie population des utilisateurs, volume de services, valeur produite, consommation d'énergie, intensité carbone. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**.
+L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
 
 <figure markdown>
-  ![L'équation de Kaya appliquée au SI](assets/img/kaya.webp)
-  <figcaption>L'équation de Kaya appliquée au SI : quatre leviers d'action — intensité carbone, efficience énergétique, efficacité et sobriété du SI.</figcaption>
+  ![Équation de Kaya appliquée au SI : CO₂ = CO₂ par énergie × énergie par calcul × calcul par service × service par valeur × valeur délivrée. Le Product Owner agit sur les services par valeur](assets/img/kaya.svg)
+  <figcaption>L'équation de Kaya appliquée au SI : quatre leviers d'action — intensité carbone, efficience énergétique, efficacité et sobriété du SI — au service d'une même valeur délivrée.</figcaption>
 </figure>
+
+**Le Product Owner agit sur la sobriété.** En priorisant le backlog, il décide combien de services sont nécessaires pour délivrer la valeur attendue. Avant d'ajouter une fonctionnalité, il applique la règle des 3U, puis cherche si la même valeur est possible avec l'existant ([C1](fiches/C1-eco-conception-services.md)).
+
+**L'équipe technique agit sur l'efficacité.** Délivrer plus de services avec la même unité de calcul amortit mieux le matériel. Le CO₂ total ne baisse toutefois que si les services ajoutés n'absorbent pas le gain. La formule part de l'énergie consommée : la fabrication du matériel se compte à part ([M1](fiches/M1-diagnostic.md)).
 
 Un bon **KPI NR** croise quatre dimensions : les **5 axes du NR**, le **cycle de vie**, le **découpage en couches**, le triptyque **People / Planet / Profit**.
 
 <figure markdown>
-  ![Les axes du NR](assets/img/nr.svg)
+  ![Les cinq axes du NR, avec un exemple d'indicateur pour quatre d'entre eux](assets/img/nr.svg)
   <figcaption>Les axes du NR.</figcaption>
 </figure>
 
@@ -245,7 +249,7 @@ Un bon **KPI NR** croise quatre dimensions : les **5 axes du NR**, le **cycle de
 > 5. L'émergence de nouveaux comportements et valeurs.
 
 <figure markdown>
-  ![Les 5 axes du NR croisés avec les couches d'architecture et les dimensions spatiale et temporelle](assets/img/sphere-5-axes.webp)
+  ![Les 5 axes du NR croisés avec les couches d'architecture et les dimensions spatiale et temporelle](assets/img/sphere-5-axes.svg)
   <figcaption>Vue d'ensemble : les 5 axes du NR enveloppent les couches d'architecture (Business → Infrastructure), selon les dimensions spatiale et temporelle.</figcaption>
 </figure>
 
@@ -419,7 +423,7 @@ chaîne de valeur. D1 et V2 encadrent l'ensemble, D2 le valorise.
 ## 6. Glossaire
 
 <figure markdown>
-  ![Les trois scopes d'émissions de GES (GHG Protocol / ISO 14064)](assets/img/arbre-ges-scopes.webp)
+  ![Les trois scopes d'émissions de GES (GHG Protocol / ISO 14064)](assets/img/arbre-ges-scopes.svg)
   <figcaption>Les trois scopes du Bilan GES (GHG Protocol / ISO 14064) : émissions directes (Scope 1), indirectes liées à l'énergie (Scope 2), et indirectes de la chaîne de valeur (Scope 3, jusqu'à 80 %).</figcaption>
 </figure>
 

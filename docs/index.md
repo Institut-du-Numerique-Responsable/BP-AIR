@@ -10,7 +10,7 @@ description: >-
 *Espace de travail collaboratif du Groupe de Travail AIR — Institut du Numérique Responsable (INR / ISIT).*
 
 <figure markdown>
-  ![Le parcours de la démarche AIR, du lancement à la valorisation](assets/img/parcours-demarche.webp)
+  ![Le parcours de la démarche AIR en 8 étapes : une boucle d'apprentissage (design thinking), une feuille de route, puis une boucle itérative d'amélioration continue](assets/img/parcours-demarche.svg)
   <figcaption>Le parcours de la démarche, du lancement à la valorisation (cliquer pour agrandir).</figcaption>
 </figure>
 
