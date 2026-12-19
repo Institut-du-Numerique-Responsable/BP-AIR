@@ -237,7 +237,7 @@ L'éco-conception est la plus efficace quand **intégrée dès la conception**. 
 
 > *« On ne pilote que ce que l'on mesure. »*
 
-L'**équation de Kaya** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
+L'**[équation de Kaya](https://fr.wiki.isit-europe.org/nr/%C3%89quation_de_Kaya)** (1993) transposée au SI relie la valeur délivrée aux utilisateurs, les services, le calcul, l'énergie et le CO₂. Axes de pilotage : **intensité carbone, efficience énergétique, efficacité du SI, sobriété**. La valeur est ce que l'on préserve ; les quatre leviers réduisent ce qu'elle coûte en CO₂.
 
 <figure markdown>
   ![Équation de Kaya appliquée au SI : CO₂ = CO₂ par énergie × énergie par calcul × calcul par service × service par valeur × valeur délivrée. Le Product Owner agit sur les services par valeur](assets/img/kaya.svg)
@@ -467,14 +467,14 @@ Les termes en lien renvoient à leur définition dans le [Wiki du Numérique Res
 
 | Terme | Définition |
 |---|---|
-| **AIR** | Architecture Informatique Responsable : nom du groupe de travail de l'INR qui écrit ce guide, et de la démarche qu'il décrit. |
+| **[AIR](https://fr.wiki.isit-europe.org/nr/Architecture_Informatique_Responsable)** | Architecture Informatique Responsable : nom du groupe de travail de l'INR qui écrit ce guide, et de la démarche qu'il décrit. |
 | **[ACV](https://fr.wiki.isit-europe.org/nr/Analyse_du_Cycle_de_Vie)** | Analyse du Cycle de Vie — impacts sur toutes les phases (fabrication, distribution, usage, fin de vie). |
 | **[Dark data](https://fr.wiki.isit-europe.org/nr/Dark_Data)** | Données conservées sans création de valeur (~52 % d'un SI). |
 | **[DEEE](https://fr.wiki.isit-europe.org/nr/DEEE)** | Déchets d'Équipements Électriques et Électroniques. |
 | **[Éco-conception](https://fr.wiki.isit-europe.org/nr/Ecoconception)** | Intégration des critères environnementaux dès la conception. |
 | **ESN** | Entreprise de Services du Numérique. |
 | **[GES](https://fr.wiki.isit-europe.org/nr/GES) / [GHG](https://fr.wiki.isit-europe.org/nr/GHG_Protocol)** | Gaz à Effet de Serre / Greenhouse Gas Protocol (Scopes 1, 2, 3). |
-| **Maturité (vs performance)** | Capacité à connaître et faire respecter les meilleures pratiques. |
+| **[Maturité](https://fr.wiki.isit-europe.org/nr/Maturit%C3%A9_Num%C3%A9rique_Responsable) (vs performance)** | Capacité à connaître et faire respecter les meilleures pratiques. |
 | **[NR](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable)** | Numérique Responsable. |
 | **[ODD](https://fr.wiki.isit-europe.org/nr/ODD)** | Objectifs de Développement Durable (ONU, 17). |
 | **ONR** | Objectifs Numérique Responsable, déclinaison des ambitions NR en objectifs pilotables. |
@@ -483,9 +483,9 @@ Les termes en lien renvoient à leur définition dans le [Wiki du Numérique Res
 | **RFI / RFP** | Request For Information (maturité) / Request For Proposal (performance, contractuel). |
 | **[RGAA](https://fr.wiki.isit-europe.org/nr/RGAA) / [WCAG](https://fr.wiki.isit-europe.org/nr/WCAG)** | Référentiels d'accessibilité (français / international). |
 | **[RGESN](https://fr.wiki.isit-europe.org/nr/RGESN)** | Référentiel Général d'Écoconception des Services Numériques. |
-| **ROT** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
+| **[ROT](https://fr.wiki.isit-europe.org/nr/Donn%C3%A9es_ROT)** | Données Redondantes, Obsolètes ou Triviales (~33 % d'un SI). |
 | **[Règle des 3U](https://fr.wiki.isit-europe.org/nr/3U)** | Un service est-il **U**tile, **U**tilisé, **U**tilisable ? |
-| **[Scope 3](https://fr.wiki.isit-europe.org/nr/GHG_Protocol)** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
+| **[Scope 3](https://fr.wiki.isit-europe.org/nr/Scope_3)** | Émissions indirectes de la chaîne de valeur (75 % des émissions déclarées en moyenne, selon le CDP). |
 | **TTL** | Time To Live — durée de vie programmée d'un environnement. |
 | **VUCA** | Volatile, Uncertain, Complex, Ambiguous. |
 
