@@ -61,8 +61,7 @@ Pour signaler une erreur sans la corriger vous-même, [ouvrez un ticket](https:/
 flowchart LR
     A["Vous modifiez une fiche<br>(Markdown)"] --> B["Pull request<br>relue par un membre"]
     B --> C["Fusion dans main"]
-    C --> D["GitHub Actions<br>construit le site"]
-    D --> E["GitHub Pages<br>publie le site"]
+    C --> D["GitHub Actions construit le site,<br>GitHub Pages le publie"]
 ```
 
 | Brique | Rôle |
