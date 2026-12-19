@@ -4,9 +4,9 @@ site_description: >-
   architecture informatique responsable — gouvernance, mesure, éco-conception,
   infrastructure, conformité. Groupe de Travail AIR de l'Institut du Numérique
   Responsable (INR / ISIT).
-site_url: https://institut-du-numerique-responsable.github.io/BP-AIR/
-repo_url: https://github.com/Institut-du-Numerique-Responsable/BP-AIR
-repo_name: INR/BP-AIR
+site_url: https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/
+repo_url: https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable
+repo_name: INR/architecture-informatique-responsable
 edit_uri: edit/main/docs/
 site_author: Institut du Numérique Responsable (INR / ISIT) — Groupe de Travail AIR
 copyright: "© INR / ISIT — Groupe de Travail AIR. Contenu sous licence CC BY-SA 4.0."

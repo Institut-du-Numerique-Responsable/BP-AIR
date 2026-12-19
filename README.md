@@ -1,22 +1,22 @@
 # BP-AIR : fiches de bonnes pratiques pour des architectures informatiques responsables
 
-[![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
-[![Version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/BP-AIR?style=flat&label=version&color=2b3a4a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/releases)
-[![Contenu : un guide et 20 fiches](https://img.shields.io/badge/contenu-guide%20%2B%2020%20fiches-2b3a4a?style=flat)](https://institut-du-numerique-responsable.github.io/BP-AIR/#les-fiches-par-theme)
+[![Site : en ligne](https://img.shields.io/badge/site-en%20ligne-007c98?style=flat&logo=materialformkdocs&logoColor=white)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/)
+[![Version publiée](https://img.shields.io/github/v/release/Institut-du-Numerique-Responsable/architecture-informatique-responsable?style=flat&label=version&color=2b3a4a)](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/releases)
+[![Contenu : un guide et 20 fiches](https://img.shields.io/badge/contenu-guide%20%2B%2020%20fiches-2b3a4a?style=flat)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/#les-fiches-par-theme)
 [![Licence : CC BY-SA 4.0](https://img.shields.io/badge/licence-CC%20BY--SA%204.0-5f6b7a?style=flat&logo=creativecommons&logoColor=white)](LICENSE)
 
-[![État du déploiement](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/BP-AIR/deploy.yml?branch=main&style=flat&label=d%C3%A9ploiement)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/deploy.yml)
-[![État des liens externes](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/BP-AIR/liens.yml?style=flat&label=liens%20externes)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/actions/workflows/liens.yml)
-[![Dernière mise à jour](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/BP-AIR/main?style=flat&label=derni%C3%A8re%20mise%20%C3%A0%20jour&color=5f6b7a)](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/commits/main)
+[![État du déploiement](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/architecture-informatique-responsable/deploy.yml?branch=main&style=flat&label=d%C3%A9ploiement)](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/actions/workflows/deploy.yml)
+[![État des liens externes](https://img.shields.io/github/actions/workflow/status/Institut-du-Numerique-Responsable/architecture-informatique-responsable/liens.yml?style=flat&label=liens%20externes)](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/actions/workflows/liens.yml)
+[![Dernière mise à jour](https://img.shields.io/github/last-commit/Institut-du-Numerique-Responsable/architecture-informatique-responsable/main?style=flat&label=derni%C3%A8re%20mise%20%C3%A0%20jour&color=5f6b7a)](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/commits/main)
 [![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-007c98?style=flat)](CONTRIBUTING.md)
 
-[![Architecture informatique responsable : guide et 20 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/BP-AIR/)
+[![Architecture informatique responsable : guide et 20 fiches de bonnes pratiques du groupe de travail AIR, réparties en six thèmes](docs/assets/img/og-bp-air.png)](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/)
 
 **AIR** signifie **Architecture Informatique Responsable**, et BP-AIR rassemble les bonnes pratiques de cette démarche. Le **Groupe de Travail AIR** de l'Institut du Numérique Responsable (INR / ISIT) écrit ici, à plusieurs, un guide et 20 fiches de bonnes pratiques pour concevoir et piloter un système d'information responsable. Chaque modification validée met le site à jour en 30 secondes environ.
 
-**Lire le guide :** <https://institut-du-numerique-responsable.github.io/BP-AIR/>
+**Lire le guide :** <https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/>
 
-**Vocabulaire :** le [Wiki du Numérique Responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l'INR définit les termes du domaine, comme le [numérique responsable](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable), l'[écoconception](https://fr.wiki.isit-europe.org/nr/Ecoconception), la [sobriété numérique](https://fr.wiki.isit-europe.org/nr/Sobri%C3%A9t%C3%A9_Num%C3%A9rique) ou la [règle des 3U](https://fr.wiki.isit-europe.org/nr/3U). Le [glossaire du guide](https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/#5-glossaire) y renvoie terme par terme.
+**Vocabulaire :** le [Wiki du Numérique Responsable](https://fr.wiki.isit-europe.org/nr/Accueil) de l'INR définit les termes du domaine, comme le [numérique responsable](https://fr.wiki.isit-europe.org/nr/Num%C3%A9rique_Responsable), l'[écoconception](https://fr.wiki.isit-europe.org/nr/Ecoconception), la [sobriété numérique](https://fr.wiki.isit-europe.org/nr/Sobri%C3%A9t%C3%A9_Num%C3%A9rique) ou la [règle des 3U](https://fr.wiki.isit-europe.org/nr/3U). Le [glossaire du guide](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/#5-glossaire) y renvoie terme par terme.
 
 ## Sommaire
 
@@ -30,16 +30,16 @@
 
 ## Le contenu
 
-Le [guide](https://institut-du-numerique-responsable.github.io/BP-AIR/guide-unifie/) pose les fondations : six piliers, l'équation de Kaya appliquée au SI, une matrice de synthèse, une boîte à outils et un glossaire. Les fiches décrivent ensuite les chantiers, un par un.
+Le [guide](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/guide-unifie/) pose les fondations : six piliers, l'équation de Kaya appliquée au SI, une matrice de synthèse, une boîte à outils et un glossaire. Les fiches décrivent ensuite les chantiers, un par un.
 
 | Thème | Fiches |
 |---|---|
-| **Gouvernance et stratégie** | [G1 Mandat](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G1-mandat/) · [G2 Parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G2-parties-prenantes/) · [G3 Objectifs et ODD](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G3-objectifs-odd/) · [G4 Feuille de route](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/G4-feuille-de-route/) |
-| **Mesure et diagnostic** | [M1 Diagnostic](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M1-diagnostic/) · [M2 Pilotage et KPI](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/M2-pilotage-kpi/) |
-| **Conception sobre** | [C1 Éco-conception des services](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C1-eco-conception-services/) · [C2 Cycle de vie des données](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C2-cycle-vie-donnees/) · [C3 IA sobre](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C3-ia-sobre/) · [C4 Dette d'intégration](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C4-dette-integration/) · [C5 Accessibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C5-accessibilite/) · [C6 Agents autonomes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C6-agents-autonomes/) (nouveauté 2027) · [C7 Applications créées par prompt](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/C7-applications-par-prompt/) (nouveauté 2027) |
-| **Infrastructure et matériel** | [I1 Infrastructures et environnements](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I1-infrastructures/) · [I2 Achats responsables](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I2-achats-responsables/) · [I3 Résilience et sobriété](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/I3-resilience/) |
-| **Chaîne de valeur** | [V1 Maturité des parties prenantes](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V1-maturite-parties-prenantes/) · [V2 Souveraineté et réversibilité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/V2-souverainete/) |
-| **Déploiement et valorisation** | [D1 Conformité](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D1-conformite/) · [D2 Communiquer et valoriser](https://institut-du-numerique-responsable.github.io/BP-AIR/fiches/D2-communiquer-valoriser/) |
+| **Gouvernance et stratégie** | [G1 Mandat](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/G1-mandat/) · [G2 Parties prenantes](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/G2-parties-prenantes/) · [G3 Objectifs et ODD](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/G3-objectifs-odd/) · [G4 Feuille de route](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/G4-feuille-de-route/) |
+| **Mesure et diagnostic** | [M1 Diagnostic](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/M1-diagnostic/) · [M2 Pilotage et KPI](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/M2-pilotage-kpi/) |
+| **Conception sobre** | [C1 Éco-conception des services](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C1-eco-conception-services/) · [C2 Cycle de vie des données](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C2-cycle-vie-donnees/) · [C3 IA sobre](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C3-ia-sobre/) · [C4 Dette d'intégration](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C4-dette-integration/) · [C5 Accessibilité](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C5-accessibilite/) · [C6 Agents autonomes](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C6-agents-autonomes/) (nouveauté 2027) · [C7 Applications créées par prompt](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/C7-applications-par-prompt/) (nouveauté 2027) |
+| **Infrastructure et matériel** | [I1 Infrastructures et environnements](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/I1-infrastructures/) · [I2 Achats responsables](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/I2-achats-responsables/) · [I3 Résilience et sobriété](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/I3-resilience/) |
+| **Chaîne de valeur** | [V1 Maturité des parties prenantes](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/V1-maturite-parties-prenantes/) · [V2 Souveraineté et réversibilité](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/V2-souverainete/) |
+| **Déploiement et valorisation** | [D1 Conformité](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/D1-conformite/) · [D2 Communiquer et valoriser](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/fiches/D2-communiquer-valoriser/) |
 
 Les 20 fiches portent aujourd'hui le statut `brouillon` : le GT les publie en transparence avant leur validation, et le site l'indique par un bandeau en tête de page.
 
@@ -55,7 +55,7 @@ Vous écrivez du Markdown dans votre navigateur, sans rien installer :
 
 Le guide [CONTRIBUTING.md](CONTRIBUTING.md) détaille la suite : créer une fiche, remplir son entête, ajouter un schéma, travailler en local avec Git, ou contribuer sans Git.
 
-Pour signaler une erreur sans la corriger vous-même, [ouvrez un ticket](https://github.com/Institut-du-Numerique-Responsable/BP-AIR/issues/new/choose).
+Pour signaler une erreur sans la corriger vous-même, [ouvrez un ticket](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/issues/new/choose).
 
 ## Fonctionnement de la publication
 
@@ -81,7 +81,7 @@ Un second automate, `liens.yml`, teste les liens externes le 1<sup>er</sup> de c
 ## Structure du dépôt
 
 ```
-BP-AIR/
+architecture-informatique-responsable/
 ├── docs/                         # tout le contenu du site
 │   ├── index.md                  # page d'accueil
 │   ├── guide-unifie.md           # le guide : fondations, matrice, outils, glossaire
@@ -129,15 +129,15 @@ Le contenu est sous licence CC BY-SA, qui impose de citer l'INR. Le site aide do
 
 En créant une fiche, vous n'avez qu'un champ à remplir pour le référencement : `description:`, une phrase de 150 à 160 caractères. MkDocs génère le reste à chaque construction.
 
-Le fichier `docs/robots.txt` est publié sous `/BP-AIR/robots.txt`. Les robots ne lisent ce fichier qu'à la racine d'un domaine : sur GitHub Pages, il sert de déclaration d'intention et n'a pas d'effet technique.
+Le fichier `docs/robots.txt` est publié sous `/architecture-informatique-responsable/robots.txt`. Les robots ne lisent ce fichier qu'à la racine d'un domaine : sur GitHub Pages, il sert de déclaration d'intention et n'a pas d'effet technique.
 
 ## Citer ce travail
 
 GitHub propose la citation dans le menu « Cite this repository », à partir de [`CITATION.cff`](CITATION.cff). En texte :
 
-> Institut du Numérique Responsable, Groupe de Travail AIR. *BP-AIR : bonnes pratiques pour des architectures informatiques responsables*, version 1.1.0, 2026. <https://institut-du-numerique-responsable.github.io/BP-AIR/>
+> Institut du Numérique Responsable, Groupe de Travail AIR. *BP-AIR : bonnes pratiques pour des architectures informatiques responsables*, version 1.1.0, 2026. <https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/>
 
-La page [Contributeurs](https://institut-du-numerique-responsable.github.io/BP-AIR/contributeurs/) nomme les personnes qui ont écrit et relu ces contenus.
+La page [Contributeurs](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/contributeurs/) nomme les personnes qui ont écrit et relu ces contenus.
 
 ## Licence
 

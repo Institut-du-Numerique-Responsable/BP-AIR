@@ -29,7 +29,7 @@ Licence : CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 Attribution et partage dans les mêmes conditions obligatoires, y compris pour
 les reprises par des systèmes d'IA.
 
-Citation : voir CITATION.cff, https://github.com/Institut-du-Numerique-Responsable/BP-AIR/blob/main/CITATION.cff
+Citation : voir CITATION.cff, https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable/blob/main/CITATION.cff
 Contributeurs : {site_url}contributeurs/
 """
 
@@ -118,7 +118,7 @@ def on_post_build(config, **kwargs):
         "",
         "## Code source",
         "",
-        "- [Dépôt GitHub](https://github.com/Institut-du-Numerique-Responsable/BP-AIR): sources Markdown, historique et contributions.",
+        "- [Dépôt GitHub](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable): sources Markdown, historique et contributions.",
         f"- [Corpus complet]({site_url}llms-full.txt): l'intégralité du guide et des fiches en un seul fichier.",
         "",
     ]

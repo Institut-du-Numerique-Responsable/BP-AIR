@@ -120,8 +120,8 @@ Le site se met à jour environ 30 secondes après la fusion. L'onglet **Actions*
 Cette méthode convient aux contributions qui touchent plusieurs fichiers.
 
 ```bash
-git clone https://github.com/Institut-du-Numerique-Responsable/BP-AIR.git
-cd BP-AIR
+git clone https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable.git
+cd architecture-informatique-responsable
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 mkdocs serve                       # aperçu sur http://127.0.0.1:8000

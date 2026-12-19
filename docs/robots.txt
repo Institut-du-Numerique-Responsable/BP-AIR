@@ -45,4 +45,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://institut-du-numerique-responsable.github.io/BP-AIR/sitemap.xml
+Sitemap: https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/sitemap.xml
