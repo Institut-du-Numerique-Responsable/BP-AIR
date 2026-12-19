@@ -31,7 +31,10 @@ reste du système d'information.
 **L'inférence pèse plus que l'entraînement.** Vous entraînez, ou faites entraîner,
 une fois. Vous servez le modèle des milliers de fois par jour, pendant des années.
 Sur la durée de vie du service, l'**inférence domine le coût total**, énergie
-comprise, et c'est pourtant l'entraînement qui capte les discussions.
+comprise, et c'est pourtant l'entraînement qui capte les discussions. Google a
+mesuré chez lui trois cinquièmes de l'énergie de l'apprentissage automatique pour
+l'inférence et deux cinquièmes pour l'entraînement
+([Patterson, Google Research, 2022](https://research.google/blog/good-news-about-the-carbon-footprint-of-machine-learning-training/)).
 
 **Vous appelez le plus gros modèle par défaut.** L'écart d'énergie par requête entre
 un grand modèle généraliste et un petit modèle spécialisé se compte en **ordres de
@@ -94,8 +97,9 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
 
 8. **Gouverner les usages.** Tenir un **inventaire des systèmes d'IA** en production
    et en test : finalité, modèle, données d'entraînement, fournisseur, niveau de
-   risque. Le règlement européen sur l'intelligence artificielle l'exige, et cet
-   inventaire aide à repérer les usages non encadrés. La **Charte IA
+   risque. Le règlement européen sur l'intelligence artificielle gradue ses
+   obligations selon ce niveau de risque : sans inventaire, vous ignorez lesquelles
+   vous concernent. Cet inventaire aide aussi à repérer les usages non encadrés. La **Charte IA
    Responsable** de l'INR porte l'engagement, la fiche [D1](D1-conformite.md) les
    échéances.
 
@@ -123,7 +127,8 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
 - Confondre coût facturé et empreinte. Un forfait à prix fixe supprime le signal
   d'usage : vous payez pareil que le service soit sobre ou non.
 - Accumuler des corpus « au cas où » et recréer le problème de [C2](C2-cycle-vie-donnees.md).
-- Renvoyer l'AI Act au juridique. Il réclame un inventaire et une traçabilité, deux
+- Renvoyer l'AI Act au juridique. Classer vos systèmes par niveau de risque et
+  tracer leur fonctionnement demandent un inventaire et une traçabilité, deux
   livrables d'architecture.
 - Raisonner en kWh seuls et oublier l'eau et la fabrication.
 

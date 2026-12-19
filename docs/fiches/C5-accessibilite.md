@@ -43,8 +43,9 @@ textuelle sert la personne qui n'accède pas à l'image, et sert aussi la connex
 ne la charge pas. L'amélioration progressive, principe fondateur de l'accessibilité,
 produit des services qui fonctionnent sur réseau faible.
 
-**Le gain le plus lourd concerne le matériel.** Le guide établit que 80 % de
-l'empreinte d'un équipement est figée dès sa fabrication, ce qui fait de
+**Le gain le plus lourd concerne le matériel.** La fabrication des équipements pèse
+60 % de l'empreinte carbone du numérique en France
+([guide, pilier 4](../guide-unifie.md#25-pilier-4-cycle-de-vie-du-materiel-et-economie-circulaire)), ce qui fait de
 l'allongement de la durée de vie le premier levier de sobriété. Un service accessible
 fonctionne sur un terminal ancien, un navigateur qui n'est pas de la dernière
 version, une connexion lente. Il retire donc un motif de renouvellement du parc.
@@ -87,7 +88,10 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
    parmi les critères d'achèvement se traite en fin de projet, donc mal et cher.
 
 5. **Automatiser ce qui s'automatise.** Les outils (axe-core, Pa11y, Lighthouse)
-   couvrent environ un tiers des critères, et ce tiers se vérifie à chaque commit
+   détectent moins de la moitié des obstacles : de 17 à 41 % selon l'outil dans le
+   test du gouvernement britannique ([GOV.UK, 2017](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)), et 57 % des anomalies
+   en volume selon Deque, l'éditeur d'axe-core ([étude d'éditeur](https://www.deque.com/automated-accessibility-coverage-report/)). Cette
+   part se vérifie à chaque commit
    dans la chaîne d'intégration continue, aux côtés des contrôles d'éco-conception
    de [C1](C1-eco-conception-services.md).
 
@@ -125,7 +129,7 @@ Voir le [guide](../guide-unifie.md#26-pilier-5-architecture-logicielle-sobre-eco
 
 - Auditer en fin de projet et découvrir des corrections structurelles quand le budget
   est consommé.
-- Croire les outils exhaustifs. Ils couvrent environ un tiers des critères, et la
+- Croire les outils exhaustifs. Ils détectent moins de la moitié des obstacles, et la
   navigation réelle échappe à l'analyse statique.
 - Poser une surcouche d'accessibilité sur un service inaccessible. Elle ajoute du
   poids, masque le problème et laisse l'obligation entière.

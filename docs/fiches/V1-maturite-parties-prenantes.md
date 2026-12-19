@@ -2,14 +2,14 @@
 id: V1
 titre: Évaluer et influencer la maturité des parties prenantes
 description: >-
-  Évaluer la maturité numérique responsable de ses fournisseurs et partenaires pour agir sur le Scope 3, qui peut représenter 80 % de l'empreinte.
+  Évaluer la maturité numérique responsable de ses fournisseurs et partenaires pour agir sur le Scope 3, qui porte en moyenne 75 % des émissions d'une entreprise.
 theme: Chaîne de valeur
 statut: brouillon
 proprietaire: INR/ISIT
 contributeurs: [Guillaume Gallon]
 reviewers: []
 version: 0.1
-maj: 2026-08-28
+maj: 2026-12-19
 fiches_liees: [G2, I2, D2]
 ---
 
@@ -19,7 +19,7 @@ fiches_liees: [G2, I2, D2]
 
 ## Objectif
 
-Étendre la démarche au-delà des murs de l'organisation : le **Scope 3 peut représenter 80 %** de l'empreinte. On influence sa chaîne de valeur en évaluant la **maturité** (pas la performance) de ses fournisseurs et partenaires.
+Étendre la démarche au-delà des murs de l'organisation : le **Scope 3 porte en moyenne 75 %** des émissions déclarées par les entreprises ([CDP, note technique sur le Scope 3, version 3.0, 2024, p. 6](https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/003/504/original/CDP-technical-note-scope-3-relevance-by-sector.pdf)). On influence sa chaîne de valeur en évaluant la **maturité** (pas la performance) de ses fournisseurs et partenaires.
 
 *Basé sur le Guide Maturité INR/ISIT — 47 questions ouvertes, 10 familles.*
 
